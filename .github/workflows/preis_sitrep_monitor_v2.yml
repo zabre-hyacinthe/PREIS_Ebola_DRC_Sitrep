@@ -484,6 +484,11 @@ jobs:
             echo "preis_watchdog_gap_alert.R absent - skip watchdog"
           fi
       # PREIS WATCHDOG END
+      - name: PREIS scrub e-mail addresses (confidentialite)
+        if: always()
+        continue-on-error: true
+        run: |
+          python3 scripts/python/scrub_emails.py geospatial data/processed data/final data/monitor_state data/logs || echo "scrub non bloquant"
       - name: Commit monitor + pipeline outputs
         if: always()
         run: |
