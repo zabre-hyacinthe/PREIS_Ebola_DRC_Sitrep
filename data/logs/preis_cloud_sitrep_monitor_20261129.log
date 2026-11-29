@@ -1176,3 +1176,29 @@
 [2026-11-29 20:34:34 UTC] SitRep page: https://insp.cd/sitrep-n197-mve-bdbv-27-11-2026/ 
 [2026-11-29 20:34:41 UTC] PDF URL resolved: https://insp.cd/wp-content/uploads/2026/11/SitRep_N197_27-11-2026_corrigee_VF.pdf 
 [2026-11-29 20:34:41 UTC] SitRep N197 already handled. No duplicate notification. 
+[2026-11-29 21:02:53 UTC] ============================================================ 
+[2026-11-29 21:02:53 UTC] PREIS Ebola RDC â€” Cloud SitRep Monitor started 
+[2026-11-29 21:02:53 UTC] ROOT: /home/runner/work/PREIS_Ebola_DRC_Sitrep/PREIS_Ebola_DRC_Sitrep 
+[2026-11-29 21:02:53 UTC] DRY_RUN: FALSE 
+[2026-11-29 21:02:53 UTC] MONITOR_EMAIL_ENABLED: TRUE 
+[2026-11-29 21:02:53 UTC] MAX_PAGES: 6 
+[2026-11-29 21:02:54 UTC] Scanning INSP category page: https://insp.cd/category/sitrep/ 
+[2026-11-29 21:03:01 UTC] Page 1: 13 SitRep candidate(s) 
+[2026-11-29 21:03:08 UTC] Page 2: 14 SitRep candidate(s) 
+[2026-11-29 21:03:16 UTC] Page 3: 15 SitRep candidate(s) 
+[2026-11-29 21:03:23 UTC] Page 4: 16 SitRep candidate(s) 
+[2026-11-29 21:03:31 UTC] Page 5: 16 SitRep candidate(s) 
+[2026-11-29 21:03:38 UTC] Page 6: 16 SitRep candidate(s) 
+[2026-11-29 21:03:45 UTC] Source https://insp.cd/?s=sitrep: 10 candidat(s), max N197 
+[2026-11-29 21:03:53 UTC] Source https://insp.cd/?s=sitrep+mve: 10 candidat(s), max N14 
+[2026-11-29 21:04:00 UTC] Source https://insp.cd/?s=sitrep&paged=2: 10 candidat(s), max N188 
+[2026-11-29 21:04:04 UTC] Source https://insp.cd/feed/: 7 candidat(s), max N197 
+[2026-11-29 21:04:10 UTC] Source https://insp.cd/wp-json/wp/v2/posts?search=sitrep&per_page=50&orderby=date&order=desc: 49 candidat(s), max N197 
+[2026-11-29 21:04:17 UTC] Source https://insp.cd/wp-json/wp/v2/posts?per_page=50&orderby=date&order=desc: 36 candidat(s), max N197 
+[2026-11-29 21:04:24 UTC] Source https://insp.cd/: 1 candidat(s), max N197 
+[2026-11-29 21:04:24 UTC] Sondage de 10 URL probable(s) pour N198 et N199 
+[2026-11-29 21:05:31 UTC] Decouverte supplementaire: 90 -> 74 SitRep candidat(s) 
+[2026-11-29 21:05:32 UTC] Latest SitRep online: N197 
+[2026-11-29 21:05:32 UTC] SitRep page: https://insp.cd/sitrep-n197-mve-bdbv-27-11-2026/ 
+[2026-11-29 21:05:38 UTC] PDF URL resolved: https://insp.cd/wp-content/uploads/2026/11/SitRep_N197_27-11-2026_corrigee_VF.pdf 
+[2026-11-29 21:05:38 UTC] SitRep N197 already handled. No duplicate notification. 
