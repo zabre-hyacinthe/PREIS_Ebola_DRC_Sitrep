@@ -108,6 +108,25 @@ if (file.exists(.reg_fp_dates)) {
   }
 }
 ## ---- FIN PREIS PATCH SERIE DATES+CLEAN v3 (auto) : dates registry ----
+## ---- PREIS PATCH DATES DERIVEES v1 (29 nov. 2026) ----
+## Dates officielles recoupees (registre + URL page + nom du PDF + etat du moniteur) produites par
+## scripts/python/derive_sitrep_dates.py. Ajoute SEULEMENT les SitReps absents de la table ci-dessus
+## (les ancres manuelles gardent la priorite). Tout echec est non bloquant : comportement inchange.
+.dd_fp <- file.path(DATA_FINAL, 'sitrep_dates_derived.csv')
+if (file.exists(.dd_fp)) {
+  .dd <- tryCatch(as.data.frame(readr::read_csv(.dd_fp, show_col_types = FALSE)), error = function(e) NULL)
+  if (!is.null(.dd) && all(c('sitrep_no', 'date') %in% names(.dd)) && nrow(.dd) > 0) {
+    .dd_sn <- suppressWarnings(as.integer(.dd[['sitrep_no']]))
+    .dd_dt <- suppressWarnings(as.Date(as.character(.dd[['date']])))
+    .dd_ok <- !is.na(.dd_sn) & !is.na(.dd_dt) & !(.dd_sn %in% as.integer(sitrep_dates$sitrep_no))
+    if (any(.dd_ok)) {
+      sitrep_dates <- dplyr::bind_rows(sitrep_dates, data.frame(sitrep_no = .dd_sn[.dd_ok], date = .dd_dt[.dd_ok]))
+      sitrep_dates <- sitrep_dates[order(sitrep_dates$sitrep_no), , drop = FALSE]
+      cat('   [PATCH] dates officielles recoupees ajoutees pour', sum(.dd_ok), 'SitRep(s)\n')
+    }
+  }
+}
+## ---- FIN PREIS PATCH DATES DERIVEES v1 ----
 
 
 

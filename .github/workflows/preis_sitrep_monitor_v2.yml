@@ -286,6 +286,12 @@ jobs:
             echo "scripts/preis_extract_cloud_national.R absent - skip"
           fi
 
+      - name: PREIS derive SitRep dates
+        if: always()
+        continue-on-error: true
+        run: |
+          python3 scripts/python/derive_sitrep_dates.py || echo "derive_sitrep_dates en erreur (non bloquant)"
+
       - name: Analyse consolidee - serie temporelle nationale (03_analyse_consolidee.R)
         if: always()
         continue-on-error: true
@@ -508,6 +514,7 @@ jobs:
           git add data/final/PREIS_validation_vs_INRB.csv || true
           git add data/final/INRB_reference_national.csv || true
           git add data/final/sitrep_registry.csv || true
+          git add data/final/sitrep_dates_derived.csv data/final/sitrep_dates_qc.csv || true
           git add outputs/analyse/serie_temporelle_nationale.csv || true
           git add outputs/analyse/tableau_zones_sante.csv || true
           git add situation_room/data/situation_room_data.json || true
