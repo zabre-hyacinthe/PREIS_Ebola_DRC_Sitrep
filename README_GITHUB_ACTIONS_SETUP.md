@@ -17,9 +17,9 @@ Settings → Secrets and variables → Actions → New repository secret
 
 Create these secrets:
 
-- `SMTP_USER` = your Gmail address, e.g. `zrhyacinthe@gmail.com`
+- `SMTP_USER` = your Gmail address, e.g. `<VOTRE_ADRESSE>`
 - `SMTP_PASS` = Gmail app password, not your normal Gmail password
-- `ALERT_FROM` = sender email, e.g. `zrhyacinthe@gmail.com`
+- `ALERT_FROM` = sender email, e.g. `<VOTRE_ADRESSE>`
 
 ## Recipients
 
@@ -27,9 +27,9 @@ Edit `alert_recipients.csv` at the root of the repository:
 
 ```csv
 active,type,name,email
-TRUE,to,Dr Zabre,raogoz@africacdc.org
-TRUE,cc,Name,name@example.org
-TRUE,bcc,Name,name@example.org
+TRUE,to,Dr Zabre,<VOTRE_ADRESSE>
+TRUE,cc,Name,<VOTRE_ADRESSE>
+TRUE,bcc,Name,<VOTRE_ADRESSE>
 ```
 
 ## Frequency

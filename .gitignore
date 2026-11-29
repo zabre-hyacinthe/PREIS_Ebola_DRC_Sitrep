@@ -162,3 +162,6 @@ outputs/qc/
 data/africa_cdc_deck/templates/
 outputs/deck_private/
 outputs/deck_private_test/
+# --- PREIS confidentialite (29 nov. 2026) : jamais de destinataires dans le depot public ---
+alert_recipients.csv
+sent_log_sitrep.csv

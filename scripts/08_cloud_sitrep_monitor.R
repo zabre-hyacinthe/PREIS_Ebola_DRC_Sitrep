@@ -639,7 +639,7 @@ tryCatch(
   },
   error = function(e) {
     email_status <<- "failed"
-    note <<- conditionMessage(e)
+    note <<- gsub("[[:alnum:]._%+-]+@[[:alnum:].-]+\\.[[:alpha:]]{2,}", "<EMAIL>", conditionMessage(e))
 
     state_row <- tibble::tibble(
       run_id = RUN_ID,
@@ -728,7 +728,7 @@ if (!MONITOR_EMAIL_ENABLED) {
     },
     error = function(e) {
       email_status <<- "failed"
-      note <<- conditionMessage(e)
+      note <<- gsub("[[:alnum:]._%+-]+@[[:alnum:].-]+\\.[[:alpha:]]{2,}", "<EMAIL>", conditionMessage(e))
       log_msg("Email sending failed: ", note)
     }
   )
