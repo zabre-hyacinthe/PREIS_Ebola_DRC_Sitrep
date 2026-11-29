@@ -116,7 +116,7 @@ sitrep_no,cfr,cas_cumules,deces_cumules,suspects,nouveaux_cas,date,nouveaux_cas_
 131,48.4,7773,3759,NA,101,2026-09-22,101,60,101,50.5,interpolated
 132,48.4,7773,3759,NA,0,2026-09-23,0,0,0,50.5,interpolated
 133,48.4,7773,3759,NA,0,2026-09-24,0,0,0,33.666666666666664,interpolated
-135,48.4,8067,3901,NA,NA,2026-09-26,NA,NA,NA,0,observed
+135,48.4,8067,3901,NA,NA,2026-09-26,NA,NA,NA,0,interpolated
 136,48.4,8067,3901,NA,0,2026-09-27,0,0,0,0,observed
 138,48.4,8067,3901,NA,NA,2026-09-29,NA,NA,NA,0,observed
 140,48.4,8224,3982,NA,NA,2026-10-01,NA,NA,NA,0,observed
@@ -172,3 +172,4 @@ sitrep_no,cfr,cas_cumules,deces_cumules,suspects,nouveaux_cas,date,nouveaux_cas_
 194,49.1,12021,5904,NA,66,2026-11-24,66,37,66,66.66666666666667,observed
 195,49.2,12089,5943,NA,68,2026-11-25,68,39,68,67.66666666666667,observed
 196,49.1,12176,5978,NA,87,2026-11-26,87,35,87,73.66666666666667,observed
+197,49.2,12254,6025,NA,78,2026-11-27,78,47,78,77.66666666666667,observed
