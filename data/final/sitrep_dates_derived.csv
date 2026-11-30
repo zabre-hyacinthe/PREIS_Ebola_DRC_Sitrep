@@ -38,8 +38,6 @@ sitrep_no,date,sources,n_sources
 58,2026-07-11,pdf_url+post_url+registry_date_raw,3
 60,2026-07-13,pdf_url+post_url+registry_date_raw,3
 63,2026-07-16,registry_date_raw,1
-136,2026-09-27,pdf_url+post_url,2
-137,2026-09-28,pdf_url+post_url,2
 138,2026-09-29,monitor_state+pdf_url+post_url,3
 139,2026-09-30,pdf_url+post_url,2
 140,2026-10-01,monitor_state+pdf_url+post_url,3
@@ -97,3 +95,5 @@ sitrep_no,date,sources,n_sources
 195,2026-11-25,monitor_state+pdf_url+post_url+registry_sitrep_date,4
 196,2026-11-26,monitor_state+pdf_url+post_url,3
 197,2026-11-27,monitor_state+pdf_url+post_url,3
+198,2026-11-28,pdf_url+post_url,2
+199,2026-11-29,monitor_state+pdf_url+post_url,3
