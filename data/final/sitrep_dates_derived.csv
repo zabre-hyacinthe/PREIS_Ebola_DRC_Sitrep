@@ -47,8 +47,8 @@ sitrep_no,date,sources,n_sources
 146,2026-10-07,monitor_state+pdf_url+post_url,3
 147,2026-10-08,pdf_url+post_url,2
 148,2026-10-09,monitor_state+pdf_url+post_url,3
-149,2026-10-10,monitor_state+pdf_url+post_url,3
-150,2026-10-11,monitor_state+pdf_url+post_url,3
+149,2026-10-10,monitor_state,1
+150,2026-10-11,monitor_state,1
 151,2026-10-12,monitor_state+pdf_url+post_url,3
 152,2026-10-13,monitor_state+pdf_url+post_url,3
 153,2026-10-14,monitor_state+pdf_url+post_url,3
