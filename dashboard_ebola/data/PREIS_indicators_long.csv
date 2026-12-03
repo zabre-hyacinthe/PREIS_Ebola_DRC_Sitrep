@@ -1212,3 +1212,6 @@
 "200","cumulative_confirmed_cases","cases","12426","pdf_banner_xcheck","observed","sitrep_pdf_xcheck","1"
 "200","cumulative_deaths","deaths","6122","pdf_banner_xcheck","observed","sitrep_pdf_xcheck","1"
 "200","case_fatality_ratio","deaths","49.3","pdf_banner_xcheck","observed","sitrep_pdf_xcheck","1"
+"201","cumulative_confirmed_cases","cases","12484","pdf_banner_xcheck","observed","sitrep_pdf_xcheck","1"
+"201","cumulative_deaths","deaths","6162","pdf_banner_xcheck","observed","sitrep_pdf_xcheck","1"
+"201","case_fatality_ratio","deaths","49.4","pdf_banner_xcheck","observed","sitrep_pdf_xcheck","1"
