@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-05T19:46:07Z",
-  "asof": "2026-12-03",
-  "sitrep": "203",
-  "sitrep_date": "2026-12-03",
+  "generated_at": "2026-12-05T20:09:39Z",
+  "asof": "2026-12-04",
+  "sitrep": "204",
+  "sitrep_date": "2026-12-04",
   "kpi": {
-    "cases": 12617,
-    "deaths": 6258,
+    "cases": 12668,
+    "deaths": 6289,
     "cfr": 49.6,
-    "new": 67,
-    "ma7": 63.7,
-    "doubling": 132,
-    "growth7": -3,
-    "cases_7d": 441,
-    "cases_trend": "STABLE",
+    "new": 51,
+    "ma7": 61.3,
+    "doubling": 130.8,
+    "growth7": -16,
+    "cases_7d": 414,
+    "cases_trend": "DECREASING",
     "cases_trend_persisted": false,
-    "deaths_7d": 280,
-    "deaths_growth7": 24,
-    "deaths_trend": "INCREASING",
+    "deaths_7d": 264,
+    "deaths_growth7": 6,
+    "deaths_trend": "STABLE",
     "deaths_trend_persisted": false,
     "recovered": 68,
     "isolation": 25,
@@ -59,19 +59,19 @@
       "alerts_validated": 36
     },
     "staleness_sitreps": {
-      "alerts_reported": 153,
-      "alerts_investigated": 186,
-      "investigation_rate": 186,
-      "contacts_followed": 142,
-      "contacts_listed": 122,
-      "suspects": 173,
-      "samples_analyzed": 155,
-      "lab_positivity": 185,
-      "vaccine": 191,
-      "community_deaths": 122,
-      "recovered": 129,
-      "isolation": 123,
-      "alerts_validated": 167
+      "alerts_reported": 154,
+      "alerts_investigated": 187,
+      "investigation_rate": 187,
+      "contacts_followed": 143,
+      "contacts_listed": 123,
+      "suspects": 174,
+      "samples_analyzed": 156,
+      "lab_positivity": 186,
+      "vaccine": 192,
+      "community_deaths": 123,
+      "recovered": 130,
+      "isolation": 124,
+      "alerts_validated": 168
     }
   },
   "response_scorecard": [
@@ -83,7 +83,7 @@
       "unit": "%",
       "status": "warn",
       "sitrep_src": 17,
-      "staleness_sitreps": 186,
+      "staleness_sitreps": 187,
       "note": null
     },
     {
@@ -94,7 +94,7 @@
       "unit": "contacts/cas",
       "status": "bad",
       "sitrep_src": 81,
-      "staleness_sitreps": 122,
+      "staleness_sitreps": 123,
       "note": "Cadre CDC original : moyenne glissante 3 semaines, non reconstructible ici -- ratio cumule au SitRep source a la place -- valeur inhabituellement basse (contacts_listed=78 pour 3874 cas cumules a ce SitRep) : a verifier, peut refleter un probleme d'extraction plutot qu'une performance reelle."
     },
     {
@@ -105,7 +105,7 @@
       "unit": "%",
       "status": "nodata",
       "sitrep_src": 61,
-      "staleness_sitreps": 142,
+      "staleness_sitreps": 143,
       "note": "Non calcule : numerateur (SitRep 61) et denominateur (SitRep 81) viennent de rapports differents -- un ratio entre points non comparables serait trompeur."
     },
     {
@@ -127,7 +127,7 @@
       "unit": "%",
       "status": "nodata",
       "sitrep_src": 48,
-      "staleness_sitreps": 155,
+      "staleness_sitreps": 156,
       "note": "Non calcule : numerateur (SitRep 48) et denominateur (SitRep 36) viennent de rapports differents -- un ratio entre points non comparables serait trompeur."
     },
     {
@@ -138,7 +138,7 @@
       "unit": "%",
       "status": "bad",
       "sitrep_src": 18,
-      "staleness_sitreps": 185,
+      "staleness_sitreps": 186,
       "note": null
     },
     {
@@ -171,7 +171,7 @@
       "unit": "%",
       "status": "bad",
       "sitrep_src": 81,
-      "staleness_sitreps": 122,
+      "staleness_sitreps": 123,
       "note": "Compare au cumul de deces TEL QUE CONNU a ce SitRep, pas au cumul actuel -- sinon ratio faussement bas"
     },
     {
@@ -1278,6 +1278,12 @@
       "nc": 67,
       "ma7": 63.67,
       "cum": 12617
+    },
+    {
+      "d": "2026-12-04",
+      "nc": 51,
+      "ma7": 61.33,
+      "cum": 12668
     }
   ],
   "provinces": [
@@ -2390,7 +2396,7 @@
     },
     {
       "k": "Fraicheur pipeline",
-      "v": "2 j depuis SitRep 203",
+      "v": "1 j depuis SitRep 204",
       "rule": "Rythme normal.",
       "level": "info",
       "detected_on": "2026-12-05"
@@ -2404,15 +2410,15 @@
     },
     {
       "k": "Reference INRB",
-      "v": "1 SitReps de retard",
-      "rule": "La reference nationale INRB utilisee pour la contre-validation independante des cumuls n'a plus ete mise a jour depuis le SitRep 202 (2026-12-02) -- 1 SitReps plus tard, les cumuls officiels ne sont plus contre-verifies (validation = 'no_ref').",
+      "v": "2 SitReps de retard",
+      "rule": "La reference nationale INRB utilisee pour la contre-validation independante des cumuls n'a plus ete mise a jour depuis le SitRep 202 (2026-12-02) -- 2 SitReps plus tard, les cumuls officiels ne sont plus contre-verifies (validation = 'no_ref').",
       "level": "warn",
       "detected_on": "2026-12-05"
     },
     {
       "k": "Repartition par province",
-      "v": "ecart 19.4%",
-      "rule": "La somme des cumuls par province (10,168) ne correspond pas exactement au total national (12,617) -- ecart de 19.4%. La ventilation par province extraite des SitReps est probablement incomplete pour certaines lignes ; ne pas sur-interpreter de petits ecarts entre provinces.",
+      "v": "ecart 19.7%",
+      "rule": "La somme des cumuls par province (10,168) ne correspond pas exactement au total national (12,668) -- ecart de 19.7%. La ventilation par province extraite des SitReps est probablement incomplete pour certaines lignes ; ne pas sur-interpreter de petits ecarts entre provinces.",
       "level": "warn",
       "detected_on": "2026-12-05"
     },
@@ -2447,14 +2453,14 @@
     {
       "k": "Zones par province",
       "v": "Ituri",
-      "rule": "Ituri : 28 zones extraites du texte SitRep 81 vs 20 calculees depuis le detail par zone (SitRep 203). Ecart possible du a un decalage temporel entre les deux extractions ou a une zone frontaliere reclassee.",
+      "rule": "Ituri : 28 zones extraites du texte SitRep 81 vs 20 calculees depuis le detail par zone (SitRep 204). Ecart possible du a un decalage temporel entre les deux extractions ou a une zone frontaliere reclassee.",
       "level": "info",
       "detected_on": "2026-12-05"
     },
     {
       "k": "Zones par province",
       "v": "Nord-Kivu",
-      "rule": "Nord-Kivu : 12 zones extraites du texte SitRep 81 vs 11 calculees depuis le detail par zone (SitRep 203). Ecart possible du a un decalage temporel entre les deux extractions ou a une zone frontaliere reclassee.",
+      "rule": "Nord-Kivu : 12 zones extraites du texte SitRep 81 vs 11 calculees depuis le detail par zone (SitRep 204). Ecart possible du a un decalage temporel entre les deux extractions ou a une zone frontaliere reclassee.",
       "level": "info",
       "detected_on": "2026-12-05"
     },
@@ -2477,8 +2483,8 @@
     {
       "name": "SitRep (INSP)",
       "cadence": "Per report",
-      "last": "2026-12-03",
-      "detail": "N°203"
+      "last": "2026-12-04",
+      "detail": "N°204"
     },
     {
       "name": "INRB reference",
@@ -2493,7 +2499,7 @@
       "detail": "Province/zone"
     }
   ],
-  "highlights": ["67 new confirmed cases in the latest report; 7-day average 64/day (-3% vs. the prior 7 days).", "Cumulative cases doubling approximately every 132 days (trailing 14-day growth).", "Case-fatality ratio 49.6% (provisional); 68 recovered, 25 in isolation.", "51 health zones affected across 3 provinces.", "Operational watch: 7 zone(s) RED, 8 ORANGE for priority verification."],
+  "highlights": ["51 new confirmed cases in the latest report; 7-day average 61/day (-16% vs. the prior 7 days).", "Cumulative cases doubling approximately every 130.8 days (trailing 14-day growth).", "Case-fatality ratio 49.6% (provisional); 68 recovered, 25 in isolation.", "51 health zones affected across 3 provinces.", "Operational watch: 7 zone(s) RED, 8 ORANGE for priority verification."],
   "manual": {
     "beds": null,
     "bed_sites": [],
@@ -2514,7 +2520,7 @@
     "build_version": "v5.0-auto",
     "build_date": "2026-12-05",
     "generator": "scripts/16_generate_situation_room_data.R",
-    "latest_sitrep_no": 203,
+    "latest_sitrep_no": 204,
     "zones_missing_coords": ["Adja", "Alimbongo", "Ango", "Ariwara", "Bafwasende", "Biena", "Boga", "Boma Mangbetu", "Bulu", "Buta", "Drodro", "Dungu", "Ganga", "Gombari", "Isiro", "Kabondo", "Kayna", "Kibirizi", "Lolwa", "Lubero", "Lubunga", "Mahagi", "Makiso-Kisangani", "Mandima", "Mangobo", "Musienene", "Mutwanga", "Nia-Nia", "Pawa", "Rumba", "Rungu", "Tshopo", "Viadana", "Wamba", "Wanierukula", "Wapinda", "Watsa", "Yakoma"]
   }
 }
