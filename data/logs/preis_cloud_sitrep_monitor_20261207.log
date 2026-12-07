@@ -596,3 +596,29 @@
 [2026-12-07 07:35:20 UTC] SitRep page: https://insp.cd/sitrep-n204-mve-bdbv-04-12-2026/ 
 [2026-12-07 07:35:25 UTC] PDF URL resolved: https://insp.cd/wp-content/uploads/2026/12/SitRep_N204_04-12-2026_corrige_VF.pdf 
 [2026-12-07 07:35:25 UTC] SitRep N204 already handled. No duplicate notification. 
+[2026-12-07 07:56:09 UTC] ============================================================ 
+[2026-12-07 07:56:09 UTC] PREIS Ebola RDC â€” Cloud SitRep Monitor started 
+[2026-12-07 07:56:09 UTC] ROOT: /home/runner/work/PREIS_Ebola_DRC_Sitrep/PREIS_Ebola_DRC_Sitrep 
+[2026-12-07 07:56:09 UTC] DRY_RUN: FALSE 
+[2026-12-07 07:56:09 UTC] MONITOR_EMAIL_ENABLED: TRUE 
+[2026-12-07 07:56:09 UTC] MAX_PAGES: 6 
+[2026-12-07 07:56:09 UTC] Scanning INSP category page: https://insp.cd/category/sitrep/ 
+[2026-12-07 07:56:16 UTC] Page 1: 13 SitRep candidate(s) 
+[2026-12-07 07:56:23 UTC] Page 2: 14 SitRep candidate(s) 
+[2026-12-07 07:56:32 UTC] Page 3: 15 SitRep candidate(s) 
+[2026-12-07 07:56:39 UTC] Page 4: 16 SitRep candidate(s) 
+[2026-12-07 07:56:45 UTC] Page 5: 16 SitRep candidate(s) 
+[2026-12-07 07:56:50 UTC] Page 6: 16 SitRep candidate(s) 
+[2026-12-07 07:56:57 UTC] Source https://insp.cd/?s=sitrep: 10 candidat(s), max N204 
+[2026-12-07 07:57:03 UTC] Source https://insp.cd/?s=sitrep+mve: 10 candidat(s), max N14 
+[2026-12-07 07:57:08 UTC] Source https://insp.cd/?s=sitrep&paged=2: 9 candidat(s), max N194 
+[2026-12-07 07:57:12 UTC] Source https://insp.cd/feed/: 8 candidat(s), max N204 
+[2026-12-07 07:57:17 UTC] Source https://insp.cd/wp-json/wp/v2/posts?search=sitrep&per_page=50&orderby=date&order=desc: 49 candidat(s), max N204 
+[2026-12-07 07:57:21 UTC] Source https://insp.cd/wp-json/wp/v2/posts?per_page=50&orderby=date&order=desc: 37 candidat(s), max N204 
+[2026-12-07 07:57:28 UTC] Source https://insp.cd/: 1 candidat(s), max N204 
+[2026-12-07 07:57:28 UTC] Sondage de 10 URL probable(s) pour N205 et N206 
+[2026-12-07 07:58:22 UTC] Decouverte supplementaire: 90 -> 74 SitRep candidat(s) 
+[2026-12-07 07:58:23 UTC] Latest SitRep online: N204 
+[2026-12-07 07:58:23 UTC] SitRep page: https://insp.cd/sitrep-n204-mve-bdbv-04-12-2026/ 
+[2026-12-07 07:58:29 UTC] PDF URL resolved: https://insp.cd/wp-content/uploads/2026/12/SitRep_N204_04-12-2026_corrige_VF.pdf 
+[2026-12-07 07:58:29 UTC] SitRep N204 already handled. No duplicate notification. 
