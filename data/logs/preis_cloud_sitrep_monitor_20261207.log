@@ -674,3 +674,36 @@
 [2026-12-07 08:47:09 UTC] SitRep page: https://insp.cd/sitrep-n204-mve-bdbv-04-12-2026/ 
 [2026-12-07 08:47:14 UTC] PDF URL resolved: https://insp.cd/wp-content/uploads/2026/12/SitRep_N204_04-12-2026_corrige_VF.pdf 
 [2026-12-07 08:47:14 UTC] SitRep N204 already handled. No duplicate notification. 
+[2026-12-07 09:11:45 UTC] ============================================================ 
+[2026-12-07 09:11:45 UTC] PREIS Ebola RDC â€” Cloud SitRep Monitor started 
+[2026-12-07 09:11:45 UTC] ROOT: /home/runner/work/PREIS_Ebola_DRC_Sitrep/PREIS_Ebola_DRC_Sitrep 
+[2026-12-07 09:11:45 UTC] DRY_RUN: FALSE 
+[2026-12-07 09:11:45 UTC] MONITOR_EMAIL_ENABLED: TRUE 
+[2026-12-07 09:11:45 UTC] MAX_PAGES: 6 
+[2026-12-07 09:11:45 UTC] Scanning INSP category page: https://insp.cd/category/sitrep/ 
+[2026-12-07 09:11:50 UTC] Page 1: 13 SitRep candidate(s) 
+[2026-12-07 09:11:54 UTC] Page 2: 14 SitRep candidate(s) 
+[2026-12-07 09:11:59 UTC] Page 3: 15 SitRep candidate(s) 
+[2026-12-07 09:12:04 UTC] Page 4: 16 SitRep candidate(s) 
+[2026-12-07 09:12:12 UTC] Page 5: 16 SitRep candidate(s) 
+[2026-12-07 09:12:16 UTC] Page 6: 16 SitRep candidate(s) 
+[2026-12-07 09:12:21 UTC] Source https://insp.cd/?s=sitrep: 10 candidat(s), max N205 
+[2026-12-07 09:12:26 UTC] Source https://insp.cd/?s=sitrep+mve: 10 candidat(s), max N14 
+[2026-12-07 09:12:30 UTC] Source https://insp.cd/?s=sitrep&paged=2: 9 candidat(s), max N195 
+[2026-12-07 09:12:33 UTC] Source https://insp.cd/feed/: 8 candidat(s), max N205 
+[2026-12-07 09:12:36 UTC] Source https://insp.cd/wp-json/wp/v2/posts?search=sitrep&per_page=50&orderby=date&order=desc: 49 candidat(s), max N205 
+[2026-12-07 09:12:39 UTC] Source https://insp.cd/wp-json/wp/v2/posts?per_page=50&orderby=date&order=desc: 37 candidat(s), max N205 
+[2026-12-07 09:12:45 UTC] Source https://insp.cd/: 1 candidat(s), max N204 
+[2026-12-07 09:12:45 UTC] Sondage de 10 URL probable(s) pour N206 et N207 
+[2026-12-07 09:13:26 UTC] Decouverte supplementaire: 90 -> 74 SitRep candidat(s) 
+[2026-12-07 09:13:26 UTC] Latest SitRep online: N205 
+[2026-12-07 09:13:26 UTC] SitRep page: https://insp.cd/sitrep-n205-mve-bdbv-05-12-2026/ 
+[2026-12-07 09:13:31 UTC] PDF URL resolved: https://insp.cd/wp-content/uploads/2026/12/SitRep_N205_05-12-2026_corrige_VF.pdf 
+[2026-12-07 09:13:31 UTC] PDF already exists locally: /home/runner/work/PREIS_Ebola_DRC_Sitrep/PREIS_Ebola_DRC_Sitrep/data/pdf/PREIS_DRC_Ebola_SitRep_205.pdf 
+[2026-12-07 09:13:31 UTC] PDF SHA256: e32c72a8e3a513757d5d899de312e17e208b3c6190ee3ef64fc716c541385491 
+[2026-12-07 09:13:31 UTC] Sending email for SitRep N205 
+[2026-12-07 09:13:34 UTC] Email sent successfully. 
+[2026-12-07 09:13:34 UTC] State updated: /home/runner/work/PREIS_Ebola_DRC_Sitrep/PREIS_Ebola_DRC_Sitrep/data/monitor_state/preis_sitrep_email_state.csv 
+[2026-12-07 09:13:34 UTC] Email status: sent 
+[2026-12-07 09:13:34 UTC] WhatsApp disabled 
+[2026-12-07 09:13:34 UTC] PREIS cloud monitor finished. 
