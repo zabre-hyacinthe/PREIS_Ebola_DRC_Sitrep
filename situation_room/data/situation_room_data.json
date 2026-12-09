@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:05:45Z",
+  "generated_at": "2026-12-09T08:26:39Z",
   "asof": "2026-12-06",
   "sitrep": "206",
   "sitrep_date": "2026-12-06",
@@ -2415,7 +2415,7 @@
     },
     {
       "k": "Detection scraper (INSP)",
-      "v": "0 SitRep(s) de retard sur le registre",
+      "v": "-1 SitRep(s) de retard sur le registre",
       "rule": "Le scraper suit le rythme du numero courant.",
       "level": "info",
       "detected_on": "2026-12-09"
