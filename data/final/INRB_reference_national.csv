@@ -388,3 +388,6 @@ sitrep_no,sitrep_date,indicator_code,value,source,supervisor_validated
 208,2026-12-08,national_cumulative_confirmed_cases,12956,INRB_reference,TRUE
 208,2026-12-08,national_cumulative_confirmed_deaths,6445,INRB_reference,TRUE
 208,2026-12-08,national_suspected_cases_in_isolation,1073,INRB_reference,TRUE
+209,2026-12-09,national_cumulative_confirmed_cases,13037,INRB_reference,TRUE
+209,2026-12-09,national_cumulative_confirmed_deaths,6495,INRB_reference,TRUE
+209,2026-12-09,national_suspected_cases_in_isolation,1082,INRB_reference,TRUE
