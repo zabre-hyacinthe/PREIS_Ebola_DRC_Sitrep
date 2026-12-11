@@ -249244,3 +249244,7 @@
 "2026-12-11 06:25:57.580404","row_start","i=31 sno=11"
 "2026-12-11 06:25:57.604001","row_start","i=32 sno=10"
 "2026-12-11 06:25:57.623405","row_start","i=33 sno=9"
+"2026-12-11 06:34:10.657556","enter_run_preis_pipeline",""
+"2026-12-11 06:37:38.894814","scrape_done","n_scraped=18"
+"2026-12-11 06:37:39.170121","merge_done","n_registry=90 n_new_or_pending=0"
+"2026-12-11 06:37:39.173523","to_process_ready","n_to_process=0 n_pending_registry=20 n_pending_not_in_scraped=20 sample_scraped=[https://insp.cd/wp-content/uploads/2026/12/SitRep_N207_07-12-2026_VF.pdf ;; https://insp.cd/wp-content/uploads/2026/12/SitRep_N206_06-12-2026_VF-1.pdf] sample_pending_registry=[local://PREIS_DRC_Ebola_SitRep_048.pdf ;; local://PREIS_DRC_Ebola_SitRep_047.pdf]"
