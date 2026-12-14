@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-14T06:21:25Z",
-  "asof": "2026-12-11",
-  "sitrep": "211",
-  "sitrep_date": "2026-12-11",
+  "generated_at": "2026-12-14T06:49:02Z",
+  "asof": "2026-12-12",
+  "sitrep": "212",
+  "sitrep_date": "2026-12-12",
   "kpi": {
-    "cases": 13158,
-    "deaths": 6575,
-    "cfr": 50,
-    "new": 53,
-    "ma7": 67.3,
-    "doubling": 136.3,
-    "growth7": 18,
-    "cases_7d": 490,
-    "cases_trend": "INCREASING",
+    "cases": 13210,
+    "deaths": 6598,
+    "cfr": 49.9,
+    "new": 52,
+    "ma7": 57.7,
+    "doubling": 138.8,
+    "growth7": 3,
+    "cases_7d": 452,
+    "cases_trend": "STABLE",
     "cases_trend_persisted": false,
-    "deaths_7d": 286,
-    "deaths_growth7": 8,
+    "deaths_7d": 266,
+    "deaths_growth7": -4,
     "deaths_trend": "STABLE",
     "deaths_trend_persisted": false,
     "recovered": 68,
@@ -59,19 +59,19 @@
       "alerts_validated": 36
     },
     "staleness_sitreps": {
-      "alerts_reported": 161,
-      "alerts_investigated": 194,
-      "investigation_rate": 194,
-      "contacts_followed": 150,
-      "contacts_listed": 130,
-      "suspects": 181,
-      "samples_analyzed": 163,
-      "lab_positivity": 193,
-      "vaccine": 199,
-      "community_deaths": 130,
-      "recovered": 137,
-      "isolation": 131,
-      "alerts_validated": 175
+      "alerts_reported": 162,
+      "alerts_investigated": 195,
+      "investigation_rate": 195,
+      "contacts_followed": 151,
+      "contacts_listed": 131,
+      "suspects": 182,
+      "samples_analyzed": 164,
+      "lab_positivity": 194,
+      "vaccine": 200,
+      "community_deaths": 131,
+      "recovered": 138,
+      "isolation": 132,
+      "alerts_validated": 176
     }
   },
   "response_scorecard": [
@@ -83,7 +83,7 @@
       "unit": "%",
       "status": "warn",
       "sitrep_src": 17,
-      "staleness_sitreps": 194,
+      "staleness_sitreps": 195,
       "note": null
     },
     {
@@ -94,7 +94,7 @@
       "unit": "contacts/cas",
       "status": "bad",
       "sitrep_src": 81,
-      "staleness_sitreps": 130,
+      "staleness_sitreps": 131,
       "note": "Cadre CDC original : moyenne glissante 3 semaines, non reconstructible ici -- ratio cumule au SitRep source a la place -- valeur inhabituellement basse (contacts_listed=78 pour 3874 cas cumules a ce SitRep) : a verifier, peut refleter un probleme d'extraction plutot qu'une performance reelle."
     },
     {
@@ -105,7 +105,7 @@
       "unit": "%",
       "status": "nodata",
       "sitrep_src": 61,
-      "staleness_sitreps": 150,
+      "staleness_sitreps": 151,
       "note": "Non calcule : numerateur (SitRep 61) et denominateur (SitRep 81) viennent de rapports differents -- un ratio entre points non comparables serait trompeur."
     },
     {
@@ -127,7 +127,7 @@
       "unit": "%",
       "status": "nodata",
       "sitrep_src": 48,
-      "staleness_sitreps": 163,
+      "staleness_sitreps": 164,
       "note": "Non calcule : numerateur (SitRep 48) et denominateur (SitRep 36) viennent de rapports differents -- un ratio entre points non comparables serait trompeur."
     },
     {
@@ -138,7 +138,7 @@
       "unit": "%",
       "status": "bad",
       "sitrep_src": 18,
-      "staleness_sitreps": 193,
+      "staleness_sitreps": 194,
       "note": null
     },
     {
@@ -171,7 +171,7 @@
       "unit": "%",
       "status": "bad",
       "sitrep_src": 81,
-      "staleness_sitreps": 130,
+      "staleness_sitreps": 131,
       "note": "Compare au cumul de deces TEL QUE CONNU a ce SitRep, pas au cumul actuel -- sinon ratio faussement bas"
     },
     {
@@ -1326,21 +1326,27 @@
       "nc": 53,
       "ma7": 67.33,
       "cum": 13158
+    },
+    {
+      "d": "2026-12-12",
+      "nc": 52,
+      "ma7": 57.67,
+      "cum": 13210
     }
   ],
   "provinces": [
     {
       "name": "Ituri",
-      "cum": 7341,
-      "deaths": 2962,
+      "cum": 7349,
+      "deaths": 2965,
       "cfr": 40.3,
       "hz": 20
     },
     {
       "name": "Nord-Kivu",
-      "cum": 3293,
-      "deaths": 1947,
-      "cfr": 59.1,
+      "cum": 3326,
+      "deaths": 1964,
+      "cfr": 59,
       "hz": 11
     },
     {
@@ -1354,43 +1360,43 @@
   "zones": [
     {
       "name": "Bunia",
-      "cum": 2269,
-      "new": 4,
+      "cum": 2271,
+      "new": 2,
       "lat": 1.565,
       "lon": 30.244,
-      "cases_last21d": 128,
-      "deaths_last21d": 70
+      "cases_last21d": 122,
+      "deaths_last21d": 65
     },
     {
       "name": "Beni",
-      "cum": 1333,
-      "new": 9,
+      "cum": 1347,
+      "new": 14,
       "lat": 0.491,
       "lon": 29.473,
-      "cases_last21d": 367,
-      "deaths_last21d": 245
+      "cases_last21d": 360,
+      "deaths_last21d": 242
     },
     {
       "name": "Rwampara",
-      "cum": 1328,
+      "cum": 1330,
       "new": 2,
       "lat": 1.53,
       "lon": 30.18,
-      "cases_last21d": 84,
-      "deaths_last21d": 48
+      "cases_last21d": 81,
+      "deaths_last21d": 46
     },
     {
       "name": "Nizi",
-      "cum": 940,
-      "new": 4,
+      "cum": 942,
+      "new": 2,
       "lat": 1.7,
       "lon": 30.06,
       "cases_last21d": 45,
-      "deaths_last21d": 24
+      "deaths_last21d": 23
     },
     {
       "name": "Mandima",
-      "cum": 787,
+      "cum": 791,
       "new": 0,
       "lat": null,
       "lon": null,
@@ -1398,27 +1404,27 @@
       "deaths_last21d": 0
     },
     {
+      "name": "Katwa",
+      "cum": 772,
+      "new": 8,
+      "lat": -0.47,
+      "lon": 29.25,
+      "cases_last21d": 63,
+      "deaths_last21d": 64
+    },
+    {
       "name": "Mongbwalu",
       "cum": 766,
-      "new": 1,
+      "new": 0,
       "lat": 1.96,
       "lon": 30.04,
       "cases_last21d": 26,
       "deaths_last21d": 20
     },
     {
-      "name": "Katwa",
-      "cum": 764,
-      "new": 6,
-      "lat": -0.47,
-      "lon": 29.25,
-      "cases_last21d": 61,
-      "deaths_last21d": 62
-    },
-    {
       "name": "Mangala",
       "cum": 497,
-      "new": 2,
+      "new": 0,
       "lat": 1.6,
       "lon": 30.4,
       "cases_last21d": 29,
@@ -1430,8 +1436,8 @@
       "new": 0,
       "lat": 1.69,
       "lon": 30.3,
-      "cases_last21d": 34,
-      "deaths_last21d": 18
+      "cases_last21d": 32,
+      "deaths_last21d": 17
     },
     {
       "name": "Nia-Nia",
@@ -1444,8 +1450,8 @@
     },
     {
       "name": "Butembo",
-      "cum": 381,
-      "new": 0,
+      "cum": 382,
+      "new": 1,
       "lat": 0.131,
       "lon": 29.29,
       "cases_last21d": 20,
@@ -1453,20 +1459,20 @@
     },
     {
       "name": "Oicha",
-      "cum": 227,
-      "new": 0,
+      "cum": 233,
+      "new": 6,
       "lat": 0.7,
       "lon": 29.52,
-      "cases_last21d": 69,
-      "deaths_last21d": 30
+      "cases_last21d": 74,
+      "deaths_last21d": 29
     },
     {
       "name": "Bambu",
-      "cum": 221,
-      "new": 0,
+      "cum": 222,
+      "new": 1,
       "lat": 1.87,
       "lon": 30.08,
-      "cases_last21d": 1,
+      "cases_last21d": 2,
       "deaths_last21d": 1
     },
     {
@@ -1479,22 +1485,22 @@
       "deaths_last21d": 0
     },
     {
-      "name": "Mambasa",
-      "cum": 215,
-      "new": 2,
-      "lat": 1.36,
-      "lon": 29.05,
-      "cases_last21d": 43,
-      "deaths_last21d": 29
-    },
-    {
       "name": "Mutwanga",
-      "cum": 215,
+      "cum": 217,
       "new": 0,
       "lat": null,
       "lon": null,
       "cases_last21d": 0,
       "deaths_last21d": 0
+    },
+    {
+      "name": "Mambasa",
+      "cum": 216,
+      "new": 1,
+      "lat": 1.36,
+      "lon": 29.05,
+      "cases_last21d": 43,
+      "deaths_last21d": 31
     },
     {
       "name": "Wamba",
@@ -1516,12 +1522,12 @@
     },
     {
       "name": "Mabalako",
-      "cum": 186,
+      "cum": 188,
       "new": 2,
       "lat": 0.42,
       "lon": 29.42,
-      "cases_last21d": 46,
-      "deaths_last21d": 19
+      "cases_last21d": 48,
+      "deaths_last21d": 20
     },
     {
       "name": "Pawa",
@@ -1534,7 +1540,7 @@
     },
     {
       "name": "Kalunguta",
-      "cum": 152,
+      "cum": 153,
       "new": 1,
       "lat": 0.3,
       "lon": 29.35,
@@ -1552,7 +1558,7 @@
     },
     {
       "name": "Isiro",
-      "cum": 130,
+      "cum": 131,
       "new": 0,
       "lat": null,
       "lon": null,
@@ -1580,10 +1586,19 @@
     {
       "name": "Masereka",
       "cum": 79,
-      "new": 1,
+      "new": 0,
       "lat": 0.2,
       "lon": 29.3,
       "cases_last21d": 15,
+      "deaths_last21d": 3
+    },
+    {
+      "name": "Vuhovi",
+      "cum": 78,
+      "new": 1,
+      "lat": 0.45,
+      "lon": 29.3,
+      "cases_last21d": 10,
       "deaths_last21d": 4
     },
     {
@@ -1592,17 +1607,8 @@
       "new": 0,
       "lat": 0.15,
       "lon": 29.4,
-      "cases_last21d": 24,
-      "deaths_last21d": 6
-    },
-    {
-      "name": "Vuhovi",
-      "cum": 77,
-      "new": 0,
-      "lat": 0.45,
-      "lon": 29.3,
-      "cases_last21d": 9,
-      "deaths_last21d": 4
+      "cases_last21d": 23,
+      "deaths_last21d": 5
     },
     {
       "name": "Lubero",
@@ -1633,7 +1639,7 @@
     },
     {
       "name": "Lolwa",
-      "cum": 47,
+      "cum": 49,
       "new": 0,
       "lat": null,
       "lon": null,
@@ -1687,7 +1693,7 @@
     },
     {
       "name": "Watsa",
-      "cum": 29,
+      "cum": 31,
       "new": 0,
       "lat": null,
       "lon": null,
@@ -1986,33 +1992,33 @@
   "cfr_scatter": [
     {
       "name": "Bunia",
-      "cum": 2269,
+      "cum": 2271,
       "cfr": 37.1
     },
     {
       "name": "Beni",
-      "cum": 1333,
+      "cum": 1347,
       "cfr": 65.3
     },
     {
       "name": "Rwampara",
-      "cum": 1328,
+      "cum": 1330,
       "cfr": 38.9
     },
     {
       "name": "Nizi",
-      "cum": 940,
-      "cfr": 38
+      "cum": 942,
+      "cfr": 37.9
+    },
+    {
+      "name": "Katwa",
+      "cum": 772,
+      "cfr": 65.7
     },
     {
       "name": "Mongbwalu",
       "cum": 766,
       "cfr": 50.3
-    },
-    {
-      "name": "Katwa",
-      "cum": 764,
-      "cfr": 66
     },
     {
       "name": "Mangala",
@@ -2026,23 +2032,23 @@
     },
     {
       "name": "Butembo",
-      "cum": 381,
-      "cfr": 62.2
+      "cum": 382,
+      "cfr": 62
     },
     {
       "name": "Oicha",
-      "cum": 227,
-      "cfr": 43.6
+      "cum": 233,
+      "cfr": 43.8
     },
     {
       "name": "Bambu",
-      "cum": 221,
-      "cfr": 23.1
+      "cum": 222,
+      "cfr": 23
     },
     {
       "name": "Mambasa",
-      "cum": 215,
-      "cfr": 58.1
+      "cum": 216,
+      "cfr": 58.8
     },
     {
       "name": "Komanda",
@@ -2051,13 +2057,13 @@
     },
     {
       "name": "Mabalako",
-      "cum": 186,
-      "cfr": 36.6
+      "cum": 188,
+      "cfr": 36.7
     },
     {
       "name": "Kalunguta",
-      "cum": 152,
-      "cfr": 52.6
+      "cum": 153,
+      "cfr": 52.3
     },
     {
       "name": "Nyankunde",
@@ -2080,14 +2086,14 @@
       "cfr": 31.6
     },
     {
+      "name": "Vuhovi",
+      "cum": 78,
+      "cfr": 35.9
+    },
+    {
       "name": "Kyondo",
       "cum": 77,
       "cfr": 40.3
-    },
-    {
-      "name": "Vuhovi",
-      "cum": 77,
-      "cfr": 36.4
     },
     {
       "name": "Kilo",
@@ -2150,94 +2156,83 @@
       "name": "Goma",
       "province": "Nord-Kivu",
       "last_case_date": "2026-07-02",
-      "days_since": 162
+      "days_since": 163
     },
     {
       "name": "Aungba",
       "province": "Ituri",
       "last_case_date": "2026-08-20",
-      "days_since": 113
+      "days_since": 114
     },
     {
       "name": "Logo",
       "province": "Ituri",
       "last_case_date": "2026-10-05",
-      "days_since": 67
+      "days_since": 68
     },
     {
       "name": "Gety",
       "province": "Ituri",
       "last_case_date": "2026-10-11",
-      "days_since": 61
+      "days_since": 62
     },
     {
       "name": "Damas",
       "province": "Ituri",
       "last_case_date": "2026-10-18",
-      "days_since": 54
+      "days_since": 55
     },
     {
       "name": "Manguredjipa",
       "province": "Nord-Kivu",
       "last_case_date": "2026-10-18",
-      "days_since": 54
+      "days_since": 55
     },
     {
       "name": "Tchomia",
       "province": "Ituri",
       "last_case_date": "2026-10-29",
-      "days_since": 43
+      "days_since": 44
     },
     {
       "name": "Kilo",
       "province": "Ituri",
       "last_case_date": "2026-11-16",
-      "days_since": 25
+      "days_since": 26
     },
     {
       "name": "Nyankunde",
       "province": "Ituri",
       "last_case_date": "2026-11-23",
-      "days_since": 18
+      "days_since": 19
     },
     {
       "name": "Aru",
       "province": "Ituri",
       "last_case_date": "2026-11-27",
-      "days_since": 14
-    },
-    {
-      "name": "Bambu",
-      "province": "Ituri",
-      "last_case_date": "2026-11-27",
-      "days_since": 14
+      "days_since": 15
     },
     {
       "name": "Kambala",
       "province": "Ituri",
       "last_case_date": "2026-11-27",
-      "days_since": 14
+      "days_since": 15
+    },
+    {
+      "name": "Rimba",
+      "province": "Ituri",
+      "last_case_date": "2026-12-02",
+      "days_since": 10
     }
   ],
   "watch_zones": [
     {
       "zone": "Beni",
       "province": "Nord-Kivu",
-      "cum_cases": 1333,
+      "cum_cases": 1347,
       "cfr": 65.3,
-      "new_24h": 9,
-      "new_7d": 133,
-      "severity": "RED",
-      "reason": "High-lethality active transmission",
-      "action": "Verify time-to-care and isolation delay; check the community-death ratio and ETC/IPC capacity in this zone."
-    },
-    {
-      "zone": "Mongbwalu",
-      "province": "Ituri",
-      "cum_cases": 766,
-      "cfr": 50.3,
-      "new_24h": 1,
-      "new_7d": 8,
+      "new_24h": 14,
+      "new_7d": 127,
       "severity": "RED",
       "reason": "High-lethality active transmission",
       "action": "Verify time-to-care and isolation delay; check the community-death ratio and ETC/IPC capacity in this zone."
@@ -2245,32 +2240,32 @@
     {
       "zone": "Katwa",
       "province": "Nord-Kivu",
-      "cum_cases": 764,
-      "cfr": 66,
-      "new_24h": 6,
-      "new_7d": 23,
+      "cum_cases": 772,
+      "cfr": 65.7,
+      "new_24h": 8,
+      "new_7d": 31,
+      "severity": "RED",
+      "reason": "High-lethality active transmission; Rapid case acceleration (7d doubling)",
+      "action": "Verify time-to-care and isolation delay; check the community-death ratio and ETC/IPC capacity in this zone."
+    },
+    {
+      "zone": "Butembo",
+      "province": "Nord-Kivu",
+      "cum_cases": 382,
+      "cfr": 62,
+      "new_24h": 1,
+      "new_7d": 9,
       "severity": "RED",
       "reason": "High-lethality active transmission",
       "action": "Verify time-to-care and isolation delay; check the community-death ratio and ETC/IPC capacity in this zone."
     },
     {
-      "zone": "Mangala",
-      "province": "Ituri",
-      "cum_cases": 497,
-      "cfr": 39.2,
-      "new_24h": 2,
-      "new_7d": 21,
-      "severity": "RED",
-      "reason": "Rapid case acceleration (7d doubling)",
-      "action": "Investigate transmission chains and contact-tracing coverage; confirm whether new cases come from already-listed contacts or unlisted chains."
-    },
-    {
       "zone": "Mambasa",
       "province": "Ituri",
-      "cum_cases": 215,
-      "cfr": 58.1,
-      "new_24h": 2,
-      "new_7d": 18,
+      "cum_cases": 216,
+      "cfr": 58.8,
+      "new_24h": 1,
+      "new_7d": 17,
       "severity": "RED",
       "reason": "High-lethality active transmission",
       "action": "Verify time-to-care and isolation delay; check the community-death ratio and ETC/IPC capacity in this zone."
@@ -2278,21 +2273,21 @@
     {
       "zone": "Kalunguta",
       "province": "Nord-Kivu",
-      "cum_cases": 152,
-      "cfr": 52.6,
+      "cum_cases": 153,
+      "cfr": 52.3,
       "new_24h": 1,
-      "new_7d": 12,
+      "new_7d": 11,
       "severity": "RED",
       "reason": "High-lethality active transmission",
       "action": "Verify time-to-care and isolation delay; check the community-death ratio and ETC/IPC capacity in this zone."
     },
     {
-      "zone": "Fataki",
-      "province": "Ituri",
-      "cum_cases": 99,
-      "cfr": 32.3,
-      "new_24h": 0,
-      "new_7d": 3,
+      "zone": "Vuhovi",
+      "province": "Nord-Kivu",
+      "cum_cases": 78,
+      "cfr": 35.9,
+      "new_24h": 1,
+      "new_7d": 6,
       "severity": "RED",
       "reason": "Rapid case acceleration (7d doubling)",
       "action": "Investigate transmission chains and contact-tracing coverage; confirm whether new cases come from already-listed contacts or unlisted chains."
@@ -2303,21 +2298,21 @@
       "cum_cases": 77,
       "cfr": 40.3,
       "new_24h": 0,
-      "new_7d": 11,
+      "new_7d": 10,
       "severity": "RED",
       "reason": "Rapid case acceleration (7d doubling)",
       "action": "Investigate transmission chains and contact-tracing coverage; confirm whether new cases come from already-listed contacts or unlisted chains."
     },
     {
-      "zone": "Vuhovi",
-      "province": "Nord-Kivu",
-      "cum_cases": 77,
-      "cfr": 36.4,
+      "zone": "Mongbwalu",
+      "province": "Ituri",
+      "cum_cases": 766,
+      "cfr": 50.3,
       "new_24h": 0,
-      "new_7d": 5,
-      "severity": "RED",
-      "reason": "Rapid case acceleration (7d doubling)",
-      "action": "Investigate transmission chains and contact-tracing coverage; confirm whether new cases come from already-listed contacts or unlisted chains."
+      "new_7d": 7,
+      "severity": "ORANGE",
+      "reason": "Sustained high lethality",
+      "action": "Monitor; confirm case-management capacity is not saturated in this zone."
     },
     {
       "zone": "Lita",
@@ -2331,23 +2326,12 @@
       "action": "Monitor; confirm case-management capacity is not saturated in this zone."
     },
     {
-      "zone": "Butembo",
-      "province": "Nord-Kivu",
-      "cum_cases": 381,
-      "cfr": 62.2,
-      "new_24h": 0,
-      "new_7d": 8,
-      "severity": "ORANGE",
-      "reason": "Sustained high lethality",
-      "action": "Monitor; confirm case-management capacity is not saturated in this zone."
-    },
-    {
       "zone": "Oicha",
       "province": "Nord-Kivu",
-      "cum_cases": 227,
-      "cfr": 43.6,
-      "new_24h": 0,
-      "new_7d": 20,
+      "cum_cases": 233,
+      "cfr": 43.8,
+      "new_24h": 6,
+      "new_7d": 22,
       "severity": "ORANGE",
       "reason": "Sustained high lethality",
       "action": "Monitor; confirm case-management capacity is not saturated in this zone."
@@ -2449,14 +2433,14 @@
     },
     {
       "k": "Fraicheur pipeline",
-      "v": "3 j depuis SitRep 211",
+      "v": "2 j depuis SitRep 212",
       "rule": "Rythme normal.",
       "level": "info",
       "detected_on": "2026-12-14"
     },
     {
       "k": "Detection scraper (INSP)",
-      "v": "-1 SitRep(s) de retard sur le registre",
+      "v": "0 SitRep(s) de retard sur le registre",
       "rule": "Le scraper suit le rythme du numero courant.",
       "level": "info",
       "detected_on": "2026-12-14"
@@ -2471,7 +2455,7 @@
     {
       "k": "Repartition par province",
       "v": "ecart 19.2%",
-      "rule": "La somme des cumuls par province (10,637) ne correspond pas exactement au total national (13,158) -- ecart de 19.2%. La ventilation par province extraite des SitReps est probablement incomplete pour certaines lignes ; ne pas sur-interpreter de petits ecarts entre provinces.",
+      "rule": "La somme des cumuls par province (10,678) ne correspond pas exactement au total national (13,210) -- ecart de 19.2%. La ventilation par province extraite des SitReps est probablement incomplete pour certaines lignes ; ne pas sur-interpreter de petits ecarts entre provinces.",
       "level": "warn",
       "detected_on": "2026-12-14"
     },
@@ -2491,29 +2475,29 @@
     },
     {
       "k": "Operational watch",
-      "v": "Mongbwalu",
-      "rule": "Mongbwalu (Ituri): High-lethality active transmission. Verify time-to-care and isolation delay; check the community-death ratio and ETC/IPC capacity in this zone.",
+      "v": "Katwa",
+      "rule": "Katwa (Nord-Kivu): High-lethality active transmission; Rapid case acceleration (7d doubling). Verify time-to-care and isolation delay; check the community-death ratio and ETC/IPC capacity in this zone.",
       "level": "bad",
       "detected_on": "2026-12-14"
     },
     {
       "k": "Operational watch",
-      "v": "Katwa",
-      "rule": "Katwa (Nord-Kivu): High-lethality active transmission. Verify time-to-care and isolation delay; check the community-death ratio and ETC/IPC capacity in this zone.",
+      "v": "Butembo",
+      "rule": "Butembo (Nord-Kivu): High-lethality active transmission. Verify time-to-care and isolation delay; check the community-death ratio and ETC/IPC capacity in this zone.",
       "level": "bad",
       "detected_on": "2026-12-14"
     },
     {
       "k": "Zones par province",
       "v": "Ituri",
-      "rule": "Ituri : 28 zones extraites du texte SitRep 81 vs 20 calculees depuis le detail par zone (SitRep 211). Ecart possible du a un decalage temporel entre les deux extractions ou a une zone frontaliere reclassee.",
+      "rule": "Ituri : 28 zones extraites du texte SitRep 81 vs 20 calculees depuis le detail par zone (SitRep 212). Ecart possible du a un decalage temporel entre les deux extractions ou a une zone frontaliere reclassee.",
       "level": "info",
       "detected_on": "2026-12-14"
     },
     {
       "k": "Zones par province",
       "v": "Nord-Kivu",
-      "rule": "Nord-Kivu : 12 zones extraites du texte SitRep 81 vs 11 calculees depuis le detail par zone (SitRep 211). Ecart possible du a un decalage temporel entre les deux extractions ou a une zone frontaliere reclassee.",
+      "rule": "Nord-Kivu : 12 zones extraites du texte SitRep 81 vs 11 calculees depuis le detail par zone (SitRep 212). Ecart possible du a un decalage temporel entre les deux extractions ou a une zone frontaliere reclassee.",
       "level": "info",
       "detected_on": "2026-12-14"
     },
@@ -2526,7 +2510,7 @@
     },
     {
       "k": "CFR_ANOMALY",
-      "v": "50%",
+      "v": "49.9%",
       "rule": "CFR soutenue au-dessus de la fourchette historique du virus Bundibugyo (Ouganda 2007 ~25%, RDC 2012 ~36%). Seuils WATCH>40%/HIGH>50% : PROVISIONAL.",
       "level": "warn",
       "detected_on": "2026-12-14"
@@ -2536,23 +2520,23 @@
     {
       "name": "SitRep (INSP)",
       "cadence": "Per report",
-      "last": "2026-12-11",
-      "detail": "N°211"
+      "last": "2026-12-12",
+      "detail": "N°212"
     },
     {
       "name": "INRB reference",
       "cadence": "Daily",
-      "last": "2026-12-11",
+      "last": "2026-12-12",
       "detail": "Reference nationale"
     },
     {
       "name": "Daily indicators",
       "cadence": "Daily",
-      "last": "2026-12-11",
+      "last": "2026-12-12",
       "detail": "Province/zone"
     }
   ],
-  "highlights": ["53 new confirmed cases in the latest report; 7-day average 67/day (+18% vs. the prior 7 days).", "Cumulative cases doubling approximately every 136.3 days (trailing 14-day growth).", "Case-fatality ratio 50% (provisional); 68 recovered, 25 in isolation.", "51 health zones affected across 3 provinces.", "Operational watch: 9 zone(s) RED, 7 ORANGE for priority verification."],
+  "highlights": ["52 new confirmed cases in the latest report; 7-day average 58/day (+3% vs. the prior 7 days).", "Cumulative cases doubling approximately every 138.8 days (trailing 14-day growth).", "Case-fatality ratio 49.9% (provisional); 68 recovered, 25 in isolation.", "51 health zones affected across 3 provinces.", "Operational watch: 7 zone(s) RED, 7 ORANGE for priority verification."],
   "manual": {
     "beds": null,
     "bed_sites": [],
@@ -2573,7 +2557,7 @@
     "build_version": "v5.0-auto",
     "build_date": "2026-12-14",
     "generator": "scripts/16_generate_situation_room_data.R",
-    "latest_sitrep_no": 211,
+    "latest_sitrep_no": 212,
     "zones_missing_coords": ["Adja", "Alimbongo", "Ango", "Ariwara", "Bafwasende", "Biena", "Boga", "Boma Mangbetu", "Bulu", "Buta", "Drodro", "Dungu", "Ganga", "Gombari", "Isiro", "Kabondo", "Kayna", "Kibirizi", "Lolwa", "Lubero", "Lubunga", "Mahagi", "Makiso-Kisangani", "Mandima", "Mangobo", "Musienene", "Mutwanga", "Nia-Nia", "Pawa", "Rumba", "Rungu", "Tshopo", "Viadana", "Wamba", "Wanierukula", "Wapinda", "Watsa", "Yakoma"]
   }
 }

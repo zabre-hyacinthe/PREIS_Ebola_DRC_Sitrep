@@ -397,3 +397,6 @@ sitrep_no,sitrep_date,indicator_code,value,source,supervisor_validated
 211,2026-12-11,national_cumulative_confirmed_cases,13158,INRB_reference,TRUE
 211,2026-12-11,national_cumulative_confirmed_deaths,6575,INRB_reference,TRUE
 211,2026-12-11,national_suspected_cases_in_isolation,1083,INRB_reference,TRUE
+212,2026-12-12,national_cumulative_confirmed_cases,13210,INRB_reference,TRUE
+212,2026-12-12,national_cumulative_confirmed_deaths,6598,INRB_reference,TRUE
+212,2026-12-12,national_suspected_cases_in_isolation,1082,INRB_reference,TRUE
