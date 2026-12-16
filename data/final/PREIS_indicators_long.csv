@@ -1251,3 +1251,6 @@
 "213","cumulative_confirmed_cases","cases","13278","cloud_inrb_daily","observed","inrb_validated","1"
 "213","cumulative_deaths","deaths","6635","cloud_inrb_daily","observed","inrb_validated","1"
 "213","case_fatality_ratio","deaths","50","cloud_inrb_daily","observed","inrb_validated","1"
+"214","cumulative_confirmed_cases","cases","13346","cloud_inrb_daily","observed","inrb_validated","1"
+"214","cumulative_deaths","deaths","6678","cloud_inrb_daily","observed","inrb_validated","1"
+"214","case_fatality_ratio","deaths","50","cloud_inrb_daily","observed","inrb_validated","1"

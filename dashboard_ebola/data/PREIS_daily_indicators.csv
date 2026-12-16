@@ -182,6 +182,7 @@
 "National","National",NA,"2026-12-11",13158,6575,53,30,50,FALSE,70
 "National","National",NA,"2026-12-12",13210,6598,52,23,49.9,FALSE,64.6
 "National","National",NA,"2026-12-13",13278,6635,68,37,50,FALSE,62.6
+"National","National",NA,"2026-12-14",13346,6678,68,43,50,FALSE,65.4
 "Province","Ituri",NA,"2026-05-14",0,NA,NA,NA,NA,FALSE,NA
 "Province","Ituri",NA,"2026-05-15",13,NA,13,NA,NA,FALSE,NA
 "Province","Ituri",NA,"2026-05-18",30,NA,17,NA,NA,FALSE,NA
@@ -360,7 +361,8 @@
 "Province","Ituri",NA,"2026-12-11",7341,2962,15,13,40.3,FALSE,21.7
 "Province","Ituri",NA,"2026-12-12",7349,2965,8,3,40.3,FALSE,17.9
 "Province","Ituri",NA,"2026-12-13",7363,2979,14,14,40.5,FALSE,16.6
-"Province","Ituri",NA,NA,93,NA,-7270,NA,NA,TRUE,15.1
+"Province","Ituri",NA,"2026-12-14",7381,2996,18,17,40.6,FALSE,17.7
+"Province","Ituri",NA,NA,93,NA,-7288,NA,NA,TRUE,14.6
 "Province","Nord-Kivu",NA,"2026-05-18",3,NA,NA,NA,NA,FALSE,NA
 "Province","Nord-Kivu",NA,"2026-05-19",3,NA,0,NA,NA,FALSE,NA
 "Province","Nord-Kivu",NA,"2026-05-20",3,NA,0,NA,NA,FALSE,NA
@@ -537,6 +539,7 @@
 "Province","Nord-Kivu",NA,"2026-12-11",3293,1947,19,5,59.1,FALSE,32.1
 "Province","Nord-Kivu",NA,"2026-12-12",3326,1964,33,17,59,FALSE,32.7
 "Province","Nord-Kivu",NA,"2026-12-13",3370,1983,44,19,58.8,FALSE,33.6
+"Province","Nord-Kivu",NA,"2026-12-14",3400,2002,30,19,58.9,FALSE,33.3
 "Province","Sud-Kivu",NA,"2026-07-11",3,1,NA,NA,33.3,FALSE,NA
 "Province","Sud-Kivu",NA,"2026-07-13",3,1,0,0,33.3,FALSE,NA
 "Province","Sud-Kivu",NA,"2026-07-15",3,1,0,0,33.3,FALSE,NA
@@ -664,6 +667,7 @@
 "Province","Sud-Kivu",NA,"2026-12-11",3,1,0,0,33.3,FALSE,0
 "Province","Sud-Kivu",NA,"2026-12-12",3,1,0,0,33.3,FALSE,0
 "Province","Sud-Kivu",NA,"2026-12-13",3,1,0,0,33.3,FALSE,0
+"Province","Sud-Kivu",NA,"2026-12-14",3,1,0,0,33.3,FALSE,0
 "Zone","Ituri","Aru","2026-05-22",1,NA,NA,NA,NA,FALSE,NA
 "Zone","Ituri","Aru","2026-05-23",1,NA,0,NA,NA,FALSE,NA
 "Zone","Ituri","Aru","2026-05-24",1,NA,0,NA,NA,FALSE,NA
@@ -836,6 +840,7 @@
 "Zone","Ituri","Aru","2026-12-11",28,9,0,0,32.1,FALSE,0
 "Zone","Ituri","Aru","2026-12-12",28,9,0,0,32.1,FALSE,0
 "Zone","Ituri","Aru","2026-12-13",28,9,0,0,32.1,FALSE,0
+"Zone","Ituri","Aru","2026-12-14",28,9,0,0,32.1,FALSE,0
 "Zone","Ituri","Aungba","2026-05-28",1,0,NA,NA,0,FALSE,NA
 "Zone","Ituri","Aungba","2026-05-29",1,0,0,0,0,FALSE,NA
 "Zone","Ituri","Aungba","2026-05-30",1,0,0,0,0,FALSE,NA
@@ -1002,6 +1007,7 @@
 "Zone","Ituri","Aungba","2026-12-11",12,5,0,0,41.7,FALSE,0
 "Zone","Ituri","Aungba","2026-12-12",12,5,0,0,41.7,FALSE,0
 "Zone","Ituri","Aungba","2026-12-13",12,5,0,0,41.7,FALSE,0
+"Zone","Ituri","Aungba","2026-12-14",12,5,0,0,41.7,FALSE,0
 "Zone","Ituri","Bambu","2026-05-20",1,NA,NA,NA,NA,FALSE,NA
 "Zone","Ituri","Bambu","2026-05-21",1,0,0,NA,0,FALSE,NA
 "Zone","Ituri","Bambu","2026-05-22",1,0,0,0,0,FALSE,NA
@@ -1176,6 +1182,7 @@
 "Zone","Ituri","Bambu","2026-12-11",221,51,0,0,23.1,FALSE,0
 "Zone","Ituri","Bambu","2026-12-12",222,51,1,0,23,FALSE,0.1
 "Zone","Ituri","Bambu","2026-12-13",223,52,1,1,23.3,FALSE,0.3
+"Zone","Ituri","Bambu","2026-12-14",223,52,0,0,23.3,FALSE,0.3
 "Zone","Ituri","Bunia","2026-05-15",0,NA,NA,NA,NA,FALSE,NA
 "Zone","Ituri","Bunia","2026-05-18",6,NA,6,NA,NA,FALSE,NA
 "Zone","Ituri","Bunia","2026-05-19",6,0,0,NA,0,FALSE,NA
@@ -1353,6 +1360,7 @@
 "Zone","Ituri","Bunia","2026-12-11",2269,842,4,3,37.1,FALSE,5.1
 "Zone","Ituri","Bunia","2026-12-12",2271,842,2,0,37.1,FALSE,4.3
 "Zone","Ituri","Bunia","2026-12-13",2275,845,4,3,37.1,FALSE,4
+"Zone","Ituri","Bunia","2026-12-14",2281,849,6,4,37.2,FALSE,4.7
 "Zone","Ituri","Damas","2026-05-26",0,NA,NA,NA,NA,FALSE,NA
 "Zone","Ituri","Damas","2026-05-27",0,NA,0,NA,NA,FALSE,NA
 "Zone","Ituri","Damas","2026-05-28",1,0,1,NA,0,FALSE,NA
@@ -1521,6 +1529,7 @@
 "Zone","Ituri","Damas","2026-12-11",41,10,0,0,24.4,FALSE,0
 "Zone","Ituri","Damas","2026-12-12",41,10,0,0,24.4,FALSE,0
 "Zone","Ituri","Damas","2026-12-13",41,10,0,0,24.4,FALSE,0
+"Zone","Ituri","Damas","2026-12-14",41,10,0,0,24.4,FALSE,0
 "Zone","Ituri","Fataki","2026-05-26",0,NA,NA,NA,NA,FALSE,NA
 "Zone","Ituri","Fataki","2026-05-27",0,NA,0,NA,NA,FALSE,NA
 "Zone","Ituri","Fataki","2026-06-16",1,NA,1,NA,NA,FALSE,NA
@@ -1672,6 +1681,7 @@
 "Zone","Ituri","Fataki","2026-12-11",99,32,0,0,32.3,FALSE,0.4
 "Zone","Ituri","Fataki","2026-12-12",99,32,0,0,32.3,FALSE,0.4
 "Zone","Ituri","Fataki","2026-12-13",99,33,0,1,33.3,FALSE,0.3
+"Zone","Ituri","Fataki","2026-12-14",99,33,0,0,33.3,FALSE,0.1
 "Zone","Ituri","Gety","2026-05-28",1,0,NA,NA,0,FALSE,NA
 "Zone","Ituri","Gety","2026-05-29",1,0,0,0,0,FALSE,NA
 "Zone","Ituri","Gety","2026-05-30",1,0,0,0,0,FALSE,NA
@@ -1838,6 +1848,7 @@
 "Zone","Ituri","Gety","2026-12-11",11,7,0,0,63.6,FALSE,0
 "Zone","Ituri","Gety","2026-12-12",11,7,0,0,63.6,FALSE,0
 "Zone","Ituri","Gety","2026-12-13",11,7,0,0,63.6,FALSE,0
+"Zone","Ituri","Gety","2026-12-14",11,7,0,0,63.6,FALSE,0
 "Zone","Ituri","Kambala","2026-06-10",1,1,NA,NA,100,FALSE,NA
 "Zone","Ituri","Kambala","2026-06-11",1,1,0,0,100,FALSE,NA
 "Zone","Ituri","Kambala","2026-06-13",1,1,0,0,100,FALSE,NA
@@ -1992,6 +2003,7 @@
 "Zone","Ituri","Kambala","2026-12-11",4,1,0,0,25,FALSE,0
 "Zone","Ituri","Kambala","2026-12-12",4,1,0,0,25,FALSE,0
 "Zone","Ituri","Kambala","2026-12-13",4,1,0,0,25,FALSE,0
+"Zone","Ituri","Kambala","2026-12-14",4,1,0,0,25,FALSE,0
 "Zone","Ituri","Kilo","2026-05-21",1,0,NA,NA,0,FALSE,NA
 "Zone","Ituri","Kilo","2026-05-22",1,0,0,0,0,FALSE,NA
 "Zone","Ituri","Kilo","2026-05-23",1,0,0,0,0,FALSE,NA
@@ -2165,6 +2177,7 @@
 "Zone","Ituri","Kilo","2026-12-11",44,16,0,0,36.4,FALSE,0
 "Zone","Ituri","Kilo","2026-12-12",44,16,0,0,36.4,FALSE,0
 "Zone","Ituri","Kilo","2026-12-13",44,16,0,0,36.4,FALSE,0
+"Zone","Ituri","Kilo","2026-12-14",47,18,3,2,38.3,FALSE,0.4
 "Zone","Ituri","Komanda","2026-05-22",NA,1,NA,NA,NA,FALSE,NA
 "Zone","Ituri","Komanda","2026-05-23",NA,1,NA,0,NA,FALSE,NA
 "Zone","Ituri","Komanda","2026-05-24",NA,1,NA,0,NA,FALSE,NA
@@ -2337,6 +2350,7 @@
 "Zone","Ituri","Komanda","2026-12-11",199,125,0,0,62.8,FALSE,0.4
 "Zone","Ituri","Komanda","2026-12-12",199,125,0,0,62.8,FALSE,0.4
 "Zone","Ituri","Komanda","2026-12-13",199,125,0,0,62.8,FALSE,0.4
+"Zone","Ituri","Komanda","2026-12-14",199,125,0,0,62.8,FALSE,0.4
 "Zone","Ituri","Lita","2026-05-28",1,0,NA,NA,0,FALSE,NA
 "Zone","Ituri","Lita","2026-05-29",1,0,0,0,0,FALSE,NA
 "Zone","Ituri","Lita","2026-05-30",1,0,0,0,0,FALSE,NA
@@ -2503,6 +2517,7 @@
 "Zone","Ituri","Lita","2026-12-11",390,193,0,1,49.5,FALSE,1
 "Zone","Ituri","Lita","2026-12-12",390,193,0,0,49.5,FALSE,1
 "Zone","Ituri","Lita","2026-12-13",390,193,0,0,49.5,FALSE,1
+"Zone","Ituri","Lita","2026-12-14",391,194,1,1,49.6,FALSE,1.1
 "Zone","Ituri","Logo","2026-06-01",1,0,NA,NA,0,FALSE,NA
 "Zone","Ituri","Logo","2026-06-02",1,0,0,0,0,FALSE,NA
 "Zone","Ituri","Logo","2026-06-04",2,0,1,0,0,FALSE,NA
@@ -2665,6 +2680,7 @@
 "Zone","Ituri","Logo","2026-12-11",14,11,0,0,78.6,FALSE,0
 "Zone","Ituri","Logo","2026-12-12",14,11,0,0,78.6,FALSE,0
 "Zone","Ituri","Logo","2026-12-13",14,11,0,0,78.6,FALSE,0
+"Zone","Ituri","Logo","2026-12-14",14,11,0,0,78.6,FALSE,0
 "Zone","Ituri","Mambasa","2026-05-26",0,NA,NA,NA,NA,FALSE,NA
 "Zone","Ituri","Mambasa","2026-05-27",0,NA,0,NA,NA,FALSE,NA
 "Zone","Ituri","Mambasa","2026-06-01",2,1,2,NA,50,FALSE,NA
@@ -2829,6 +2845,7 @@
 "Zone","Ituri","Mambasa","2026-12-11",215,125,2,1,58.1,FALSE,2.6
 "Zone","Ituri","Mambasa","2026-12-12",216,127,1,2,58.8,FALSE,2.4
 "Zone","Ituri","Mambasa","2026-12-13",217,128,1,1,59,FALSE,1.9
+"Zone","Ituri","Mambasa","2026-12-14",218,129,1,1,59.2,FALSE,1.7
 "Zone","Ituri","Mangala","2026-05-28",1,0,NA,NA,0,FALSE,NA
 "Zone","Ituri","Mangala","2026-05-29",1,0,0,0,0,FALSE,NA
 "Zone","Ituri","Mangala","2026-05-30",1,0,0,0,0,FALSE,NA
@@ -2995,6 +3012,7 @@
 "Zone","Ituri","Mangala","2026-12-11",497,195,2,2,39.2,FALSE,3
 "Zone","Ituri","Mangala","2026-12-12",497,195,0,0,39.2,FALSE,1
 "Zone","Ituri","Mangala","2026-12-13",498,195,1,0,39.2,FALSE,1
+"Zone","Ituri","Mangala","2026-12-14",499,195,1,0,39.1,FALSE,1
 "Zone","Ituri","Mongbwalu","2026-05-14",0,NA,NA,NA,NA,FALSE,NA
 "Zone","Ituri","Mongbwalu","2026-05-15",0,NA,0,NA,NA,FALSE,NA
 "Zone","Ituri","Mongbwalu","2026-05-18",1,NA,1,NA,NA,FALSE,NA
@@ -3173,6 +3191,7 @@
 "Zone","Ituri","Mongbwalu","2026-12-11",766,385,1,1,50.3,FALSE,1.1
 "Zone","Ituri","Mongbwalu","2026-12-12",766,385,0,0,50.3,FALSE,1
 "Zone","Ituri","Mongbwalu","2026-12-13",769,387,3,2,50.3,FALSE,1.1
+"Zone","Ituri","Mongbwalu","2026-12-14",769,388,0,1,50.5,FALSE,1.1
 "Zone","Ituri","Nizi","2026-05-21",1,0,NA,NA,0,FALSE,NA
 "Zone","Ituri","Nizi","2026-05-22",2,0,1,0,0,FALSE,NA
 "Zone","Ituri","Nizi","2026-05-23",2,0,0,0,0,FALSE,NA
@@ -3346,6 +3365,7 @@
 "Zone","Ituri","Nizi","2026-12-11",940,357,4,1,38,FALSE,3
 "Zone","Ituri","Nizi","2026-12-12",942,357,2,0,37.9,FALSE,2.9
 "Zone","Ituri","Nizi","2026-12-13",942,357,0,0,37.9,FALSE,2.9
+"Zone","Ituri","Nizi","2026-12-14",944,361,2,4,38.2,FALSE,3
 "Zone","Ituri","Nyankunde","2026-05-18",4,NA,NA,NA,NA,FALSE,NA
 "Zone","Ituri","Nyankunde","2026-05-19",4,0,0,NA,0,FALSE,NA
 "Zone","Ituri","Nyankunde","2026-05-20",5,0,1,0,0,FALSE,NA
@@ -3522,6 +3542,7 @@
 "Zone","Ituri","Nyankunde","2026-12-11",146,48,0,0,32.9,FALSE,0
 "Zone","Ituri","Nyankunde","2026-12-12",146,48,0,0,32.9,FALSE,0
 "Zone","Ituri","Nyankunde","2026-12-13",146,48,0,0,32.9,FALSE,0
+"Zone","Ituri","Nyankunde","2026-12-14",146,48,0,0,32.9,FALSE,0
 "Zone","Ituri","Nyankunde",NA,93,NA,-53,NA,NA,TRUE,0
 "Zone","Ituri","Rimba","2026-05-26",0,NA,NA,NA,NA,FALSE,NA
 "Zone","Ituri","Rimba","2026-05-27",0,NA,0,NA,NA,FALSE,NA
@@ -3685,6 +3706,7 @@
 "Zone","Ituri","Rimba","2026-12-11",31,7,0,0,22.6,FALSE,0
 "Zone","Ituri","Rimba","2026-12-12",31,7,0,0,22.6,FALSE,0
 "Zone","Ituri","Rimba","2026-12-13",31,7,0,0,22.6,FALSE,0
+"Zone","Ituri","Rimba","2026-12-14",31,7,0,0,22.6,FALSE,0
 "Zone","Ituri","Rwampara","2026-05-15",13,NA,NA,NA,NA,FALSE,NA
 "Zone","Ituri","Rwampara","2026-05-18",19,NA,6,NA,NA,FALSE,NA
 "Zone","Ituri","Rwampara","2026-05-19",25,0,6,NA,0,FALSE,NA
@@ -3862,6 +3884,7 @@
 "Zone","Ituri","Rwampara","2026-12-11",1328,516,2,4,38.9,FALSE,5
 "Zone","Ituri","Rwampara","2026-12-12",1330,517,2,1,38.9,FALSE,4.3
 "Zone","Ituri","Rwampara","2026-12-13",1334,523,4,6,39.2,FALSE,3.7
+"Zone","Ituri","Rwampara","2026-12-14",1338,527,4,4,39.4,FALSE,3.7
 "Zone","Ituri","Tchomia","2026-06-09",2,0,NA,NA,0,FALSE,NA
 "Zone","Ituri","Tchomia","2026-06-10",2,0,0,0,0,FALSE,NA
 "Zone","Ituri","Tchomia","2026-06-11",2,0,0,0,0,FALSE,NA
@@ -4017,6 +4040,7 @@
 "Zone","Ituri","Tchomia","2026-12-11",86,27,0,0,31.4,FALSE,0
 "Zone","Ituri","Tchomia","2026-12-12",86,27,0,0,31.4,FALSE,0
 "Zone","Ituri","Tchomia","2026-12-13",86,27,0,0,31.4,FALSE,0
+"Zone","Ituri","Tchomia","2026-12-14",86,27,0,0,31.4,FALSE,0
 "Zone","Nord-Kivu","Beni","2026-05-28",2,0,NA,NA,0,FALSE,NA
 "Zone","Nord-Kivu","Beni","2026-05-29",2,0,0,0,0,FALSE,NA
 "Zone","Nord-Kivu","Beni","2026-05-30",2,0,0,0,0,FALSE,NA
@@ -4183,6 +4207,7 @@
 "Zone","Nord-Kivu","Beni","2026-12-11",1333,870,9,3,65.3,FALSE,19
 "Zone","Nord-Kivu","Beni","2026-12-12",1347,880,14,10,65.3,FALSE,18.1
 "Zone","Nord-Kivu","Beni","2026-12-13",1373,893,26,13,65,FALSE,18.3
+"Zone","Nord-Kivu","Beni","2026-12-14",1392,907,19,14,65.2,FALSE,18
 "Zone","Nord-Kivu","Butembo","2026-05-18",1,NA,NA,NA,NA,FALSE,NA
 "Zone","Nord-Kivu","Butembo","2026-05-19",1,NA,0,NA,NA,FALSE,NA
 "Zone","Nord-Kivu","Butembo","2026-05-20",1,NA,0,NA,NA,FALSE,NA
@@ -4359,6 +4384,7 @@
 "Zone","Nord-Kivu","Butembo","2026-12-11",381,237,0,1,62.2,FALSE,1.1
 "Zone","Nord-Kivu","Butembo","2026-12-12",382,237,1,0,62,FALSE,1.3
 "Zone","Nord-Kivu","Butembo","2026-12-13",382,238,0,1,62.3,FALSE,1.1
+"Zone","Nord-Kivu","Butembo","2026-12-14",382,239,0,1,62.6,FALSE,1.1
 "Zone","Nord-Kivu","Goma","2026-05-18",1,NA,NA,NA,NA,FALSE,NA
 "Zone","Nord-Kivu","Goma","2026-05-19",1,NA,0,NA,NA,FALSE,NA
 "Zone","Nord-Kivu","Goma","2026-05-20",1,NA,0,NA,NA,FALSE,NA
@@ -4535,6 +4561,7 @@
 "Zone","Nord-Kivu","Goma","2026-12-11",1,0,0,0,0,FALSE,0
 "Zone","Nord-Kivu","Goma","2026-12-12",1,0,0,0,0,FALSE,0
 "Zone","Nord-Kivu","Goma","2026-12-13",1,0,0,0,0,FALSE,0
+"Zone","Nord-Kivu","Goma","2026-12-14",1,0,0,0,0,FALSE,0
 "Zone","Nord-Kivu","Kalunguta","2026-05-24",1,NA,NA,NA,NA,FALSE,NA
 "Zone","Nord-Kivu","Kalunguta","2026-05-25",1,NA,0,NA,NA,FALSE,NA
 "Zone","Nord-Kivu","Kalunguta","2026-05-26",1,NA,0,NA,NA,FALSE,NA
@@ -4705,6 +4732,7 @@
 "Zone","Nord-Kivu","Kalunguta","2026-12-11",152,80,1,0,52.6,FALSE,1.7
 "Zone","Nord-Kivu","Kalunguta","2026-12-12",153,80,1,0,52.3,FALSE,1.6
 "Zone","Nord-Kivu","Kalunguta","2026-12-13",154,80,1,0,51.9,FALSE,1.3
+"Zone","Nord-Kivu","Kalunguta","2026-12-14",155,80,1,0,51.6,FALSE,1.3
 "Zone","Nord-Kivu","Katwa","2026-05-18",1,NA,NA,NA,NA,FALSE,NA
 "Zone","Nord-Kivu","Katwa","2026-05-19",1,NA,0,NA,NA,FALSE,NA
 "Zone","Nord-Kivu","Katwa","2026-05-20",1,NA,0,NA,NA,FALSE,NA
@@ -4881,6 +4909,7 @@
 "Zone","Nord-Kivu","Katwa","2026-12-11",764,504,6,1,66,FALSE,3.3
 "Zone","Nord-Kivu","Katwa","2026-12-12",772,507,8,3,65.7,FALSE,4.4
 "Zone","Nord-Kivu","Katwa","2026-12-13",779,509,7,2,65.3,FALSE,5
+"Zone","Nord-Kivu","Katwa","2026-12-14",784,511,5,2,65.2,FALSE,5.7
 "Zone","Nord-Kivu","Kyondo","2026-05-25",1,NA,NA,NA,NA,FALSE,NA
 "Zone","Nord-Kivu","Kyondo","2026-05-26",1,NA,0,NA,NA,FALSE,NA
 "Zone","Nord-Kivu","Kyondo","2026-05-28",1,0,0,NA,0,FALSE,NA
@@ -5049,6 +5078,7 @@
 "Zone","Nord-Kivu","Kyondo","2026-12-11",77,31,0,0,40.3,FALSE,1.6
 "Zone","Nord-Kivu","Kyondo","2026-12-12",77,31,0,0,40.3,FALSE,1.4
 "Zone","Nord-Kivu","Kyondo","2026-12-13",79,31,2,0,39.2,FALSE,1.7
+"Zone","Nord-Kivu","Kyondo","2026-12-14",79,31,0,0,39.2,FALSE,1.4
 "Zone","Nord-Kivu","Mabalako","2026-06-13",1,0,NA,NA,0,FALSE,NA
 "Zone","Nord-Kivu","Mabalako","2026-06-14",1,0,0,0,0,FALSE,NA
 "Zone","Nord-Kivu","Mabalako","2026-06-15",1,0,0,0,0,FALSE,NA
@@ -5201,6 +5231,7 @@
 "Zone","Nord-Kivu","Mabalako","2026-12-11",186,68,2,0,36.6,FALSE,1.3
 "Zone","Nord-Kivu","Mabalako","2026-12-12",188,69,2,1,36.7,FALSE,1.3
 "Zone","Nord-Kivu","Mabalako","2026-12-13",191,71,3,2,37.2,FALSE,1.7
+"Zone","Nord-Kivu","Mabalako","2026-12-14",193,71,2,0,36.8,FALSE,1.9
 "Zone","Nord-Kivu","Manguredjipa","2026-05-29",0,NA,NA,NA,NA,FALSE,NA
 "Zone","Nord-Kivu","Manguredjipa","2026-05-30",0,NA,0,NA,NA,FALSE,NA
 "Zone","Nord-Kivu","Manguredjipa","2026-08-26",1,0,1,NA,0,FALSE,NA
@@ -5304,6 +5335,7 @@
 "Zone","Nord-Kivu","Manguredjipa","2026-12-11",16,5,0,0,31.2,FALSE,0
 "Zone","Nord-Kivu","Manguredjipa","2026-12-12",16,5,0,0,31.2,FALSE,0
 "Zone","Nord-Kivu","Manguredjipa","2026-12-13",16,5,0,0,31.2,FALSE,0
+"Zone","Nord-Kivu","Manguredjipa","2026-12-14",16,5,0,0,31.2,FALSE,0
 "Zone","Nord-Kivu","Masereka","2026-06-10",1,0,NA,NA,0,FALSE,NA
 "Zone","Nord-Kivu","Masereka","2026-06-11",1,1,0,1,100,FALSE,NA
 "Zone","Nord-Kivu","Masereka","2026-06-13",1,0,0,-1,0,FALSE,NA
@@ -5458,6 +5490,7 @@
 "Zone","Nord-Kivu","Masereka","2026-12-11",79,25,1,0,31.6,FALSE,0.6
 "Zone","Nord-Kivu","Masereka","2026-12-12",79,25,0,0,31.6,FALSE,0.6
 "Zone","Nord-Kivu","Masereka","2026-12-13",79,25,0,0,31.6,FALSE,0.4
+"Zone","Nord-Kivu","Masereka","2026-12-14",79,25,0,0,31.6,FALSE,0.4
 "Zone","Nord-Kivu","Oicha","2026-05-24",1,NA,NA,NA,NA,FALSE,NA
 "Zone","Nord-Kivu","Oicha","2026-05-25",1,NA,0,NA,NA,FALSE,NA
 "Zone","Nord-Kivu","Oicha","2026-05-26",1,NA,0,NA,NA,FALSE,NA
@@ -5628,6 +5661,7 @@
 "Zone","Nord-Kivu","Oicha","2026-12-11",227,99,0,0,43.6,FALSE,2.9
 "Zone","Nord-Kivu","Oicha","2026-12-12",233,102,6,3,43.8,FALSE,3.1
 "Zone","Nord-Kivu","Oicha","2026-12-13",237,103,4,1,43.5,FALSE,3
+"Zone","Nord-Kivu","Oicha","2026-12-14",240,105,3,2,43.8,FALSE,2.4
 "Zone","Nord-Kivu","Vuhovi","2026-06-10",1,1,NA,NA,100,FALSE,NA
 "Zone","Nord-Kivu","Vuhovi","2026-06-11",1,1,0,0,100,FALSE,NA
 "Zone","Nord-Kivu","Vuhovi","2026-06-13",1,1,0,0,100,FALSE,NA
@@ -5782,6 +5816,7 @@
 "Zone","Nord-Kivu","Vuhovi","2026-12-11",77,28,0,0,36.4,FALSE,0.7
 "Zone","Nord-Kivu","Vuhovi","2026-12-12",78,28,1,0,35.9,FALSE,0.9
 "Zone","Nord-Kivu","Vuhovi","2026-12-13",79,28,1,0,35.4,FALSE,1
+"Zone","Nord-Kivu","Vuhovi","2026-12-14",79,28,0,0,35.4,FALSE,1
 "Zone","Sud-Kivu","Miti-Murhesa","2026-07-11",3,1,NA,NA,33.3,FALSE,NA
 "Zone","Sud-Kivu","Miti-Murhesa","2026-07-13",3,1,0,0,33.3,FALSE,NA
 "Zone","Sud-Kivu","Miti-Murhesa","2026-07-15",3,1,0,0,33.3,FALSE,NA
@@ -5909,3 +5944,4 @@
 "Zone","Sud-Kivu","Miti-Murhesa","2026-12-11",3,1,0,0,33.3,FALSE,0
 "Zone","Sud-Kivu","Miti-Murhesa","2026-12-12",3,1,0,0,33.3,FALSE,0
 "Zone","Sud-Kivu","Miti-Murhesa","2026-12-13",3,1,0,0,33.3,FALSE,0
+"Zone","Sud-Kivu","Miti-Murhesa","2026-12-14",3,1,0,0,33.3,FALSE,0
