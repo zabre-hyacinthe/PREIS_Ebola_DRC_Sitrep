@@ -51,7 +51,7 @@ sitrep_no,date,sources,n_sources
 151,2026-10-12,monitor_state,1
 152,2026-10-13,monitor_state,1
 153,2026-10-14,monitor_state,1
-154,2026-10-15,monitor_state+pdf_url+post_url,3
+154,2026-10-15,monitor_state,1
 155,2026-10-16,monitor_state+pdf_url+post_url,3
 156,2026-10-17,monitor_state+pdf_url+post_url,3
 157,2026-10-18,monitor_state+pdf_url+post_url,3
@@ -111,3 +111,4 @@ sitrep_no,date,sources,n_sources
 212,2026-12-12,monitor_state+pdf_url+post_url,3
 213,2026-12-13,monitor_state+pdf_url+post_url,3
 214,2026-12-14,monitor_state+pdf_url+post_url,3
+215,2026-12-15,monitor_state+pdf_url+post_url,3
