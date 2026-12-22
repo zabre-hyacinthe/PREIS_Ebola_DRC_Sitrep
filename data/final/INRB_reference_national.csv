@@ -418,3 +418,12 @@ sitrep_no,sitrep_date,indicator_code,value,source,supervisor_validated
 218,2026-12-18,national_cumulative_confirmed_cases,13566,INRB_reference,TRUE
 218,2026-12-18,national_cumulative_confirmed_deaths,6800,INRB_reference,TRUE
 218,2026-12-18,national_suspected_cases_in_isolation,1036,INRB_reference,TRUE
+219,2026-12-19,national_cumulative_confirmed_cases,13637,INRB_reference,TRUE
+219,2026-12-19,national_cumulative_confirmed_deaths,6843,INRB_reference,TRUE
+219,2026-12-19,national_suspected_cases_in_isolation,909,INRB_reference,TRUE
+220,2026-12-20,national_cumulative_confirmed_cases,13709,INRB_reference,TRUE
+220,2026-12-20,national_cumulative_confirmed_deaths,6879,INRB_reference,TRUE
+220,2026-12-20,national_suspected_cases_in_isolation,946,INRB_reference,TRUE
+221,2026-12-21,national_cumulative_confirmed_cases,13759,INRB_reference,TRUE
+221,2026-12-21,national_cumulative_confirmed_deaths,6917,INRB_reference,TRUE
+221,2026-12-21,national_suspected_cases_in_isolation,890,INRB_reference,TRUE
