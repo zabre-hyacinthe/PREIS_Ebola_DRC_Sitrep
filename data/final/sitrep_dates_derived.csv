@@ -63,7 +63,7 @@ sitrep_no,date,sources,n_sources
 163,2026-10-24,monitor_state+pdf_url+post_url,3
 164,2026-10-25,monitor_state+pdf_url+post_url,3
 165,2026-10-26,monitor_state+pdf_url+post_url,3
-166,2026-10-27,monitor_state+pdf_url+post_url,3
+166,2026-10-27,monitor_state,1
 167,2026-10-28,monitor_state+pdf_url+post_url,3
 168,2026-10-29,monitor_state+pdf_url+post_url,3
 169,2026-10-30,monitor_state+pdf_url+post_url,3
