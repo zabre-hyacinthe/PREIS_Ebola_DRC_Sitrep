@@ -1,5 +1,5 @@
 orig,target,action,size_before,size_after
-PREIS_DRC_Ebola_SitRep_222.pdf,SitRep_222_2026.pdf,renamed,971546,971546
+PREIS_DRC_Ebola_SitRep_222.pdf,SitRep_222_2026.pdf,kept_existing,971546,971546
 SitRep_01_2026.pdf,SitRep_01_2026.pdf,already_ok,4722765,4722765
 SitRep_02_2026.pdf,SitRep_02_2026.pdf,already_ok,1098745,1098745
 SitRep_04_2026.pdf,SitRep_04_2026.pdf,already_ok,1489626,1489626
@@ -141,6 +141,7 @@ SitRep_219_2026.pdf,SitRep_219_2026.pdf,already_ok,967043,967043
 SitRep_22_2026.pdf,SitRep_22_2026.pdf,already_ok,1227132,1227132
 SitRep_220_2026.pdf,SitRep_220_2026.pdf,already_ok,953510,953510
 SitRep_221_2026.pdf,SitRep_221_2026.pdf,already_ok,963386,963386
+SitRep_222_2026.pdf,SitRep_222_2026.pdf,already_ok,971546,971546
 SitRep_23_2026.pdf,SitRep_23_2026.pdf,already_ok,1187794,1187794
 SitRep_24_2026.pdf,SitRep_24_2026.pdf,already_ok,1356164,1356164
 SitRep_25_2026.pdf,SitRep_25_2026.pdf,already_ok,1380972,1380972
