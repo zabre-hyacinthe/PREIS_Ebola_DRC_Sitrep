@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:29:21Z",
+  "generated_at": "2026-12-25T04:45:14Z",
   "asof": "2026-12-21",
   "sitrep": "221",
   "sitrep_date": "2026-12-21",
@@ -2501,9 +2501,9 @@
     },
     {
       "k": "Reference INRB",
-      "v": "0 SitReps de retard",
-      "rule": "A jour.",
-      "level": "info",
+      "v": "161 SitReps de retard",
+      "rule": "La reference nationale INRB utilisee pour la contre-validation independante des cumuls n'a plus ete mise a jour depuis le SitRep 60 (2026-07-13) -- 161 SitReps plus tard, les cumuls officiels ne sont plus contre-verifies (validation = 'no_ref').",
+      "level": "bad",
       "detected_on": "2026-12-25"
     },
     {
@@ -2580,7 +2580,7 @@
     {
       "name": "INRB reference",
       "cadence": "Daily",
-      "last": "2026-12-21",
+      "last": "2026-07-13",
       "detail": "Reference nationale"
     },
     {
