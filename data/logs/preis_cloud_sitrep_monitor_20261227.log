@@ -1461,3 +1461,24 @@
 [2026-12-27 17:32:39 UTC] SitRep page: https://insp.cd/sitrep-n225-mve-bdbv-25-12-2026/ 
 [2026-12-27 17:32:44 UTC] PDF URL resolved: https://insp.cd/wp-content/uploads/2026/12/SitRep_N225_25-12-2026_VF-2.pdf 
 [2026-12-27 17:32:44 UTC] SitRep N225 already handled. No duplicate notification. 
+[2026-12-27 18:15:42 UTC] ============================================================ 
+[2026-12-27 18:15:42 UTC] PREIS Ebola RDC â€” Cloud SitRep Monitor started 
+[2026-12-27 18:15:42 UTC] ROOT: /home/runner/work/PREIS_Ebola_DRC_Sitrep/PREIS_Ebola_DRC_Sitrep 
+[2026-12-27 18:15:42 UTC] DRY_RUN: FALSE 
+[2026-12-27 18:15:42 UTC] MONITOR_EMAIL_ENABLED: TRUE 
+[2026-12-27 18:15:42 UTC] MAX_PAGES: 6 
+[2026-12-27 18:15:42 UTC] Scanning INSP category page: https://insp.cd/category/sitrep/ 
+[2026-12-27 18:15:52 UTC] Page 1: 13 SitRep candidate(s) 
+[2026-12-27 18:19:44 UTC] Source https://insp.cd/?s=sitrep: inaccessible 
+[2026-12-27 18:20:09 UTC] Source https://insp.cd/?s=sitrep+mve: inaccessible 
+[2026-12-27 18:20:34 UTC] Source https://insp.cd/?s=sitrep&paged=2: inaccessible 
+[2026-12-27 18:20:59 UTC] Source https://insp.cd/feed/: inaccessible 
+[2026-12-27 18:21:24 UTC] Source https://insp.cd/wp-json/wp/v2/posts?search=sitrep&per_page=50&orderby=date&order=desc: inaccessible 
+[2026-12-27 18:21:49 UTC] Source https://insp.cd/wp-json/wp/v2/posts?per_page=50&orderby=date&order=desc: inaccessible 
+[2026-12-27 18:22:14 UTC] Source https://insp.cd/: inaccessible 
+[2026-12-27 18:22:14 UTC] Sondage de 10 URL probable(s) pour N226 et N227 
+[2026-12-27 18:23:32 UTC] Decouverte supplementaire: 13 -> 13 SitRep candidat(s) 
+[2026-12-27 18:23:32 UTC] Latest SitRep online: N225 
+[2026-12-27 18:23:32 UTC] SitRep page: https://insp.cd/sitrep-n225-mve-bdbv-25-12-2026/ 
+[2026-12-27 18:23:37 UTC] PDF URL resolved: https://insp.cd/wp-content/uploads/2026/12/SitRep_N225_25-12-2026_VF-2.pdf 
+[2026-12-27 18:23:37 UTC] SitRep N225 already handled. No duplicate notification. 
