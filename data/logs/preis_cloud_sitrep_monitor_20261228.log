@@ -328,3 +328,26 @@
 [2026-12-28 07:59:10 UTC] Decouverte supplementaire: 90 -> 74 SitRep candidat(s) 
 [2026-12-28 07:59:10 UTC] Latest SitRep online: N225 
 [2026-12-28 07:59:10 UTC] SitRep page: https://insp.cd/sitrep-n225-mve-bdbv-25-12-2026/ 
+[2026-12-28 08:08:35 UTC] ============================================================ 
+[2026-12-28 08:08:35 UTC] PREIS Ebola RDC â€” Cloud SitRep Monitor started 
+[2026-12-28 08:08:35 UTC] ROOT: /home/runner/work/PREIS_Ebola_DRC_Sitrep/PREIS_Ebola_DRC_Sitrep 
+[2026-12-28 08:08:35 UTC] DRY_RUN: FALSE 
+[2026-12-28 08:08:35 UTC] MONITOR_EMAIL_ENABLED: TRUE 
+[2026-12-28 08:08:35 UTC] MAX_PAGES: 6 
+[2026-12-28 08:08:35 UTC] Scanning INSP category page: https://insp.cd/category/sitrep/ 
+[2026-12-28 08:08:45 UTC] Page 1: 13 SitRep candidate(s) 
+[2026-12-28 08:08:56 UTC] Page 2: 14 SitRep candidate(s) 
+[2026-12-28 08:09:39 UTC] Page 3: 15 SitRep candidate(s) 
+[2026-12-28 08:13:38 UTC] Source https://insp.cd/?s=sitrep: inaccessible 
+[2026-12-28 08:14:03 UTC] Source https://insp.cd/?s=sitrep+mve: inaccessible 
+[2026-12-28 08:14:28 UTC] Source https://insp.cd/?s=sitrep&paged=2: inaccessible 
+[2026-12-28 08:14:53 UTC] Source https://insp.cd/feed/: inaccessible 
+[2026-12-28 08:15:18 UTC] Source https://insp.cd/wp-json/wp/v2/posts?search=sitrep&per_page=50&orderby=date&order=desc: inaccessible 
+[2026-12-28 08:15:43 UTC] Source https://insp.cd/wp-json/wp/v2/posts?per_page=50&orderby=date&order=desc: inaccessible 
+[2026-12-28 08:16:08 UTC] Source https://insp.cd/: inaccessible 
+[2026-12-28 08:16:08 UTC] Sondage de 10 URL probable(s) pour N226 et N227 
+[2026-12-28 08:18:12 UTC] Decouverte supplementaire: 42 -> 35 SitRep candidat(s) 
+[2026-12-28 08:18:12 UTC] Latest SitRep online: N225 
+[2026-12-28 08:18:12 UTC] SitRep page: https://insp.cd/sitrep-n225-mve-bdbv-25-12-2026/ 
+[2026-12-28 08:18:17 UTC] PDF URL resolved: https://insp.cd/wp-content/uploads/2026/12/SitRep_N225_25-12-2026_VF-2.pdf 
+[2026-12-28 08:18:17 UTC] SitRep N225 already handled. No duplicate notification. 
