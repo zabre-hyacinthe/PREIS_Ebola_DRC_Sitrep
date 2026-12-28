@@ -44,3 +44,28 @@
 [2026-12-28 00:44:46 UTC] SitRep page: https://insp.cd/sitrep-n225-mve-bdbv-25-12-2026/ 
 [2026-12-28 00:44:52 UTC] PDF URL resolved: https://insp.cd/wp-content/uploads/2026/12/SitRep_N225_25-12-2026_VF-2.pdf 
 [2026-12-28 00:44:52 UTC] SitRep N225 already handled. No duplicate notification. 
+[2026-12-28 01:46:44 UTC] ============================================================ 
+[2026-12-28 01:46:44 UTC] PREIS Ebola RDC â€” Cloud SitRep Monitor started 
+[2026-12-28 01:46:44 UTC] ROOT: /home/runner/work/PREIS_Ebola_DRC_Sitrep/PREIS_Ebola_DRC_Sitrep 
+[2026-12-28 01:46:44 UTC] DRY_RUN: FALSE 
+[2026-12-28 01:46:44 UTC] MONITOR_EMAIL_ENABLED: TRUE 
+[2026-12-28 01:46:44 UTC] MAX_PAGES: 6 
+[2026-12-28 01:46:44 UTC] Scanning INSP category page: https://insp.cd/category/sitrep/ 
+[2026-12-28 01:46:58 UTC] Page 1: 13 SitRep candidate(s) 
+[2026-12-28 01:47:09 UTC] Page 2: 14 SitRep candidate(s) 
+[2026-12-28 01:47:21 UTC] Page 3: 15 SitRep candidate(s) 
+[2026-12-28 01:47:38 UTC] Page 4: 16 SitRep candidate(s) 
+[2026-12-28 01:48:07 UTC] Page 5: 16 SitRep candidate(s) 
+[2026-12-28 01:52:19 UTC] Source https://insp.cd/?s=sitrep: inaccessible 
+[2026-12-28 01:52:44 UTC] Source https://insp.cd/?s=sitrep+mve: inaccessible 
+[2026-12-28 01:53:09 UTC] Source https://insp.cd/?s=sitrep&paged=2: inaccessible 
+[2026-12-28 01:53:34 UTC] Source https://insp.cd/feed/: inaccessible 
+[2026-12-28 01:53:59 UTC] Source https://insp.cd/wp-json/wp/v2/posts?search=sitrep&per_page=50&orderby=date&order=desc: inaccessible 
+[2026-12-28 01:54:24 UTC] Source https://insp.cd/wp-json/wp/v2/posts?per_page=50&orderby=date&order=desc: inaccessible 
+[2026-12-28 01:54:49 UTC] Source https://insp.cd/: inaccessible 
+[2026-12-28 01:54:49 UTC] Sondage de 10 URL probable(s) pour N226 et N227 
+[2026-12-28 01:57:10 UTC] Decouverte supplementaire: 74 -> 57 SitRep candidat(s) 
+[2026-12-28 01:57:10 UTC] Latest SitRep online: N225 
+[2026-12-28 01:57:10 UTC] SitRep page: https://insp.cd/sitrep-n225-mve-bdbv-25-12-2026/ 
+[2026-12-28 01:57:15 UTC] PDF URL resolved: https://insp.cd/wp-content/uploads/2026/12/SitRep_N225_25-12-2026_VF-2.pdf 
+[2026-12-28 01:57:15 UTC] SitRep N225 already handled. No duplicate notification. 
